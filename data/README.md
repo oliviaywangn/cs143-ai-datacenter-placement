@@ -38,3 +38,36 @@ Range: $950 to $15,245 per acre, median $2,789.
 
 The ERCOT prices page (https://www.ercot.com/mktinfo/prices) is electricity
 price data and is not used for this table.
+
+## `county_landcost_panel_tx.csv`
+
+One row per Texas county per year, 2002–2025 (254 × 24 = 6,096 rows). Merge on
+`county_fips` **and** `year`. Built by `python scripts/run_land_panel.py`, which
+asks for a free USDA Quick Stats API key (https://quickstats.nass.usda.gov/api)
+and then runs `scripts/build_county_landcost_panel.py`.
+
+| column | meaning |
+|---|---|
+| `county_fips`, `county_name`, `year` | keys |
+| `ag_land_bldg_value_per_acre_usd` | county value of ag land and buildings, $/acre |
+| `tx_state_value_per_acre_usd` | Texas statewide value that year (USDA annual Land Values survey) |
+| `county_to_state_ratio` | county value ÷ state value |
+| `method` | `census` (direct county number), `interpolated`, or `extrapolated` |
+| `is_interpolated` | 1 for every value that is not a direct census number |
+| `prev_census_year`, `next_census_year` | census years used as anchors |
+| `census_value_raw` | NASS value as published, census years only |
+
+How values are made:
+- **Census years** (2002, 2007, 2012, 2017, 2022): the county's own Census of
+  Agriculture value. All 254 counties have a value in every census year.
+- **Years in between:** the county/state ratio is interpolated linearly between
+  the two census years and multiplied by that year's statewide value.
+- **2023–2025:** the 2022 ratio is held fixed and multiplied by the statewide
+  value, so these years can't show county-specific changes.
+
+Only 1,270 rows (21%) are direct observations; filter on `is_interpolated == 0`
+when you need only measured values.
+
+Sources: USDA NASS Quick Stats, item
+`AG LAND, INCL BUILDINGS - ASSET VALUE, MEASURED IN $ / ACRE`
+(CENSUS at county level; SURVEY, annual, at state level).
