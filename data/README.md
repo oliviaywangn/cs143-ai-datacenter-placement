@@ -71,3 +71,24 @@ when you need only measured values.
 Sources: USDA NASS Quick Stats, item
 `AG LAND, INCL BUILDINGS - ASSET VALUE, MEASURED IN $ / ACRE`
 (CENSUS at county level; SURVEY, annual, at state level).
+
+## `county_cash_rent_tx_2025.csv`
+
+One row per Texas county (254), year 2025, from the USDA NASS county Cash Rents
+survey. Built by `python scripts/build_county_cash_rent.py` from the Quick Stats
+export saved unmodified in `data/source/nass_quickstats_cash_rent_tx_county_2025.csv`.
+
+For each rent type (`rent_pasture`, `rent_cropland_nonirrigated`,
+`rent_cropland_irrigated`) there are four columns:
+- `*_usd_per_acre`: average cash rent paid per acre in 2025
+- `*_cv_pct`: NASS coefficient of variation (higher = less precise)
+- `*_missing`: 1 if NASS did not publish the county (too few survey responses)
+- `*_other_counties_usd`: NASS's single combined value for all unpublished counties
+
+Coverage: pasture 212, non-irrigated cropland 177, irrigated cropland 36 counties;
+19 counties have no published rent of any type. `ag_district` is the NASS
+agricultural statistics district (blank for counties with no rows).
+
+Rent reflects farm income, not development value: Travis County's pasture rent
+($10/acre) is near the median even though its land value is among the highest.
+Use it alongside, not instead of, `ag_land_bldg_value_per_acre_usd`.
