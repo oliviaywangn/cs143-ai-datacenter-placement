@@ -1,0 +1,29 @@
+{
+  "status": "ready_to_share_as_county_cost_proxy",
+  "year": 2025,
+  "county_rows": 254,
+  "join_keys": [
+    "county_fips",
+    "year"
+  ],
+  "csv_sha256": "add9fe673d6bd6be585a4bc4ccc83797b32a381787c5ba127f0decd0c9c7f8ff",
+  "county_specific_candidate_ranges": 248,
+  "statewide_fallback_rows": 6,
+  "incomplete_priced_utility_coverage": 210,
+  "single_priced_utility_rows": 48,
+  "facility_exceeds_all_candidate_industrial_sales_rows": 91,
+  "share_with": "SHARE_WITH_TEAMMATES.md",
+  "interpretation": "2025 industrial retail utility price scenarios for a constant 100 MW facility; not verified county tariffs or a county-to-load-zone crosswalk.",
+  "checks_passed": [
+    "Census FIPS/name equality",
+    "unique complete county-year keys",
+    "finite positive proxy prices",
+    "100 MW annual energy and costs",
+    "scenario-to-summary consistency",
+    "explicit state fallbacks",
+    "representativeness flags",
+    "missing unsupported DAM baselines",
+    "one-to-one and many-to-one joins",
+    "registered raw source checksums"
+  ]
+}

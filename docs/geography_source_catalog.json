@@ -1,0 +1,68 @@
+{
+  "data/raw/geography/f8612025.zip": {
+    "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+    "period": "2025",
+    "version": "2025 final data",
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/13.2-Non-Opt-In-Entity-NOIE-Load-Zone-Changes-Request-of-Lamar-Electric-Cooperative-REVISED.pdf": {
+    "url": "https://www.ercot.com/files/docs/2025/12/04/13.2-Non-Opt-In-Entity-NOIE-Load-Zone-Changes-Request-of-Lamar-Electric-Cooperative-REVISED.pdf",
+    "period": "2025",
+    "version": "Revised 2025-12-04",
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/9-3-commercial-markets-update.pdf": {
+    "url": "https://www.ercot.com/files/docs/2025/01/27/9-3-commercial-markets-update.pdf",
+    "period": "2025",
+    "version": "February 3 2025 meeting",
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/ext.00000203.0000000000000000.20261103.030302607.NUECES_ELEC__FUL.zip": {
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1294150433",
+    "period": "Posted 2026-11-03; full snapshot cutoff not independently verified",
+    "version": "20261103.030302607",
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/RPT.00010008.0000000000000000.20261028.000157588.CIM_Oct_ML4_1_11032026_SP_List_and_EB_Mapping.zip": {
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1291716886",
+    "period": "Posted 2026-10-28; filename model 2026-11-03; inner filenames 2026-10-15",
+    "version": "CIM_Oct_ML4_1",
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/tdsp_esi_id_report_user_guide.doc": {
+    "url": "https://www.ercot.com/files/docs/2013/10/17/tdsp_esi_id_report_user_guide.doc",
+    "period": null,
+    "version": "User guide page updated 2024-10-15",
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/ercot_esiid_listing_20261103.html": {
+    "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=203",
+    "period": "Catalog retrieved 2026-11-03",
+    "version": null,
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/ercot_sp_mapping_listing_20261103.html": {
+    "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=10008",
+    "period": "Catalog retrieved 2026-11-03",
+    "version": null,
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/puct_coop_metadata.json": {
+    "url": "https://services6.arcgis.com/N6Lzvtb46cpxThhu/arcgis/rest/services/COOP_DIST/FeatureServer/310?f=pjson",
+    "period": "Metadata only; geographic vintage varies",
+    "version": null,
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/icf_zone_attributes.json": {
+    "url": "https://services3.arcgis.com/fwwoCWVtaahwlvxO/ArcGIS/rest/services/ERCOT_Load_Zones/FeatureServer/7/query?where=1%3D1&outFields=*&returnGeometry=false&f=pjson",
+    "period": "2022 layer; date applicability unverified",
+    "version": null,
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  },
+  "data/raw/geography/arcgis_load_zone_search.json": {
+    "url": "https://www.arcgis.com/sharing/rest/search?f=pjson&q=ERCOT%20%22load%20zones%22&num=100",
+    "period": "Catalog retrieved 2026-11-03",
+    "version": null,
+    "download_time_basis": "file mtime captured during verified curl download; copies preserved mtime"
+  }
+}

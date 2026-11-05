@@ -1,0 +1,11 @@
+{
+  "active_ercot_service_rows": 26053,
+  "matched_station_rows": 26053,
+  "unmatched_county_rows": 3724,
+  "possible_noie_rows": 0,
+  "mapping_snapshot_date": "2026-11-03",
+  "county_count": 7,
+  "candidate_set_complete": false,
+  "baseline_assignment": false,
+  "limitations": "Current sample, one TDSP, incomplete retail/NOIE coverage; not a historical 2025 assignment."
+}

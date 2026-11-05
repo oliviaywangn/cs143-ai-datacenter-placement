@@ -1,0 +1,4 @@
+utility_id,load_zone,evidence_year,zone_source,rule_notes
+1015,LZ_AEN,2025,https://www.ercot.com/files/docs/2025/01/27/9-3-commercial-markets-update.pdf,Austin Energy is the AEN NOIE zone in the official 2025 ERCOT map legend; no map geometry is digitized.
+16604,LZ_CPS,2025,https://www.ercot.com/files/docs/2025/01/27/9-3-commercial-markets-update.pdf,City of San Antonio/CPS Energy is the CPS NOIE zone in the official 2025 ERCOT map legend; no map geometry is digitized.
+10649,LZ_RAYBN,2025,https://www.ercot.com/files/docs/2025/12/04/13.2-Non-Opt-In-Entity-NOIE-Load-Zone-Changes-Request-of-Lamar-Electric-Cooperative-REVISED.pdf,The 2025 ERCOT memo identifies Lamar load in Rayburn and proposes transfer to North in 2030; current G-and-T affiliation must not replace settlement-zone evidence.

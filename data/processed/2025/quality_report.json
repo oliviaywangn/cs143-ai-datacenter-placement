@@ -1,0 +1,108 @@
+{
+  "year": 2025,
+  "status": "complete_proxy_analysis_ercot_assignments_unresolved",
+  "county_count": 254,
+  "county_mapping_status_counts": {
+    "single_zone": 0,
+    "multiple_zones": 0,
+    "unresolved": 254,
+    "outside": 0
+  },
+  "county_coverage_status_counts": {
+    "inside": 0,
+    "outside": 0,
+    "partial": 0,
+    "unknown": 254
+  },
+  "county_zone_association_count": 14,
+  "counties_with_zone_candidates": 14,
+  "load_zones": [
+    "LZ_AEN",
+    "LZ_CPS",
+    "LZ_HOUSTON",
+    "LZ_LCRA",
+    "LZ_NORTH",
+    "LZ_RAYBN",
+    "LZ_SOUTH",
+    "LZ_WEST"
+  ],
+  "excluded_settlement_points": {
+    "HB_BUSAVG": 8760,
+    "HB_HOUSTON": 8760,
+    "HB_HUBAVG": 8760,
+    "HB_NORTH": 8760,
+    "HB_PAN": 8760,
+    "HB_SOUTH": 8760,
+    "HB_WEST": 8760
+  },
+  "hourly_rows": 70080,
+  "exact_duplicate_source_records": 0,
+  "conflicting_source_records": 0,
+  "unresolved_timestamp_records": 0,
+  "invalid_price_intervals": 0,
+  "missing_priced_intervals": 0,
+  "checks_passed": [
+    "254 unique string Texas FIPS",
+    "one county-year row per county",
+    "unique zone/UTC interval keys",
+    "load zones separate from hubs/nodes",
+    "resolved keys within expected delivery-year grid",
+    "one elapsed hour per DAM interval",
+    "mapping zones exist in selected year",
+    "no outside/unresolved baseline metrics",
+    "county joins validated many-to-one"
+  ],
+  "uncertainties": [
+    "ERCOT reports no maintained county/load-zone crosswalk (user-provided correspondence in docs/ERCOT_RESPONSE.md). Complete service/substation electrical assignments have not been reconstructed.",
+    "Geographic screening never proves service to an individual parcel.",
+    "Downloaded archive is a snapshot; no claim of future correction finality."
+  ],
+  "interpretation": "Wholesale energy expenditure under a day-ahead price scenario; 100 MW constant total facility demand, including overhead. Not a delivered bill.",
+  "dam_and_mapping_status": "complete_prices_mapping_review_required",
+  "county_cost_comparison_basis": "eia_industrial_retail_proxy_ranges",
+  "proxy_summary": {
+    "year": 2025,
+    "status": "complete_proxy_for_county_comparison",
+    "county_count": 254,
+    "counties_with_utility_price_candidates": 248,
+    "statewide_fallback_count": 6,
+    "statewide_fallback_counties": [
+      "Crane County",
+      "Fort Bend County",
+      "Loving County",
+      "Ward County",
+      "Wichita County",
+      "Winkler County"
+    ],
+    "eligible_price_utilities": 89,
+    "linked_price_utilities": 70,
+    "county_utility_scenario_count": 596,
+    "counties_with_incomplete_priced_utility_coverage": 210,
+    "counties_with_single_priced_utility": 48,
+    "counties_where_facility_exceeds_all_candidate_industrial_sales": 91,
+    "affiliation_proxy_counts": {
+      "ercot_reported_only": 128,
+      "ercot_and_other_reported": 96,
+      "other_grid_reported_only": 30
+    },
+    "state_industrial_benchmark_usd_per_mwh": 63.5,
+    "priced_candidate_range_is_exhaustive": false,
+    "definitive_ercot_mapping_inferred": false,
+    "units": "USD/MWh; expenditure USD; 100 MW total facility demand; annual elapsed hours",
+    "input_sha256": {
+      "data/raw/geography/f8612025.zip": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396",
+      "data/raw/geography/epa_02_10_2025.html": "24f257aa54d0d5012cfda0748ea06b47b4e6e65421a5c636ebdccd78fdf83042"
+    },
+    "limitations": "Historical utility/state industrial average applied to 100 MW constant facility demand. County utility membership does not establish parcel availability, capacity, a quoted tariff, or an ERCOT load zone. Range covers priced candidates only; no utility or county consumption weights.",
+    "checks_passed": [
+      "254 unique string county FIPS and county-year keys",
+      "many-to-one utility price join",
+      "unique county-utility-year scenarios",
+      "no delivery-only price used as bundled price",
+      "reported BA components aggregated before price ratio",
+      "no cross-county consumption weights",
+      "no definite ERCOT footprint or load zone inferred",
+      "all counties have finite proxy cost endpoints"
+    ]
+  }
+}

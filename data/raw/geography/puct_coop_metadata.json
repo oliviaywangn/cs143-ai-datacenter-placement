@@ -1,0 +1,2740 @@
+{
+  "currentVersion" : 12, 
+  "id" : 310, 
+  "name" : "COOP_DIST", 
+  "type" : "Feature Layer", 
+  "serviceItemId" : "8bd7d46e88354017a8cbb6af96c65d0c", 
+  "cacheMaxAge" : 30, 
+  "displayField" : "COMPANY_NAME", 
+  "description" : "The UNOFFICIAL Cooperative (COOP_DIST) certified electric service area boundaries geospatial data layer has been created to display the geographic extent that utilities deliver electricity. The official certified electric service area boundaries are on file as county mylar maps and are available upon request at Public Utility Commission of Texas (PUCT) Central Records. Any amendments to those boundaries since the mylar maps were retired in the 1970's are recorded in PUCT Dockets.Unless otherwise noted, data was submitted by the electric utilities; Data edited by Public Utility Commission of Texas (PUCT) Infrastructure Staff Gary Horton (GIS Specialist) and Reginald Tuvilla (Electric Infrastructure Analyst) on July 22, 2020; Data delivered to the PUCT by Miguel Pavon, who had been working with ongoing edits to service area boundaries at TxGIO (formerly TNRIS); Original data source Platts.", 
+  "copyrightText" : "", 
+  "defaultVisibility" : true, 
+  "editingInfo" : {
+    "lastEditDate" : 1782769079772, 
+    "schemaLastEditDate" : 1782769079772, 
+    "dataLastEditDate" : 1782769079772
+  }, 
+  "relationships" : [], 
+  "isDataVersioned" : false, 
+  "hasContingentValuesDefinition" : false, 
+  "supportsAppend" : true, 
+  "supportsCalculate" : true, 
+  "supportsASyncCalculate" : true, 
+  "supportsTruncate" : true, 
+  "supportsAttachmentsByUploadId" : true, 
+  "supportsAttachmentsResizing" : true, 
+  "supportsRollbackOnFailureParameter" : true, 
+  "supportsStatistics" : true, 
+  "supportsExceedsLimitStatistics" : true, 
+  "supportsAdvancedQueries" : true, 
+  "supportsValidateSql" : true, 
+  "supportsCoordinatesQuantization" : true, 
+  "supportsLayerOverrides" : true, 
+  "supportsTilesAndBasicQueriesMode" : true, 
+  "supportsFieldDescriptionProperty" : true, 
+  "supportsQuantizationEditMode" : true, 
+  "supportsColumnStoreIndex" : true, 
+  "supportsApplyEditsWithGlobalIds" : false, 
+  "supportsMultiScaleGeometry" : true, 
+  "supportsReturningQueryGeometry" : true, 
+  "enableNullGeometry" : false, 
+  "hasGeometryProperties" : true, 
+  "geometryProperties" : 
+  {
+    "shapeAreaFieldName" : "Shape__Area", 
+    "shapeLengthFieldName" : "Shape__Length", 
+    "units" : "esriMeters"
+  }, 
+  "advancedQueryCapabilities" : {
+    "supportsPagination" : true, 
+    "supportsPaginationOnAggregatedQueries" : true, 
+    "supportsQueryRelatedPagination" : true, 
+    "supportsQueryWithDistance" : true, 
+    "supportsOutDistance" : true, 
+    "supportsReturningQueryExtent" : true, 
+    "supportsStatistics" : true, 
+    "supportsOrderBy" : true, 
+    "supportsDistinct" : true, 
+    "supportsQueryWithResultType" : true, 
+    "supportsSqlExpression" : true, 
+    "supportsTimeRelation" : true, 
+    "supportsAdvancedQueryRelated" : true, 
+    "supportsCountDistinct" : true, 
+    "supportsPercentileStatistics" : true, 
+    "supportsApproxPercentileStatistics" : true, 
+    "supportsSpatialAggregationStatistics" : true, 
+    "supportsTrueCurve" : true, 
+    "supportedSpatialAggregationStatistics" : [
+      "EnvelopeAggregate", 
+      "CentroidAggregate", 
+      "ConvexHullAggregate"
+    ], 
+    "supportsLod" : true, 
+    "supportsQueryWithLodSR" : false, 
+    "supportedLodTypes" : [
+      "geohash"
+    ], 
+    "supportsReturningGeometryCentroid" : true, 
+    "supportsReturningGeometryEnvelope" : true, 
+    "supportsReturningGeometryProperties" : true, 
+    "supportsQueryWithDatumTransformation" : true, 
+    "supportsCurrentUserQueries" : true, 
+    "supportsHavingClause" : true, 
+    "supportsOutFieldSQLExpression" : true, 
+    "supportsMaxRecordCountFactor" : true, 
+    "supportsTopFeaturesQuery" : true, 
+    "supportsDisjointSpatialRel" : true, 
+    "supportsQueryWithCacheHint" : true, 
+    "supportedOperationsWithCacheHint" : [
+      "query", 
+      "queryTopFilter", 
+      "queryAnalytics", 
+      "queryAttachments", 
+      "queryRelated", 
+      "queryBins", 
+      "queryPivot"
+    ], 
+    "supportsQueryAnalytic" : true, 
+    "supportsQueryPivot" : true, 
+    "supportsQueryBins" : true, 
+    "supportsDefaultSR" : true, 
+    "supportsTranslations" : false, 
+    "supportsAggIds" : true, 
+    "supportsQueryWithCollation" : true, 
+    "supportsISODOW" : true, 
+    "supportsISOWeek" : true, 
+    "supportsFullTextSearch" : true, 
+    "fullTextSearchCapabilities" : {
+      "supportsAccentSensitivity" : true, 
+      "supportsStopWords" : true, 
+      "supportsSearchOperator" : true, 
+      "supportsOperator" : true
+    }
+  }, 
+  "advancedQueryAnalyticCapabilities" : {
+    "supportsLinearRegression" : true, 
+    "supportsTrendlineRegression" : true, 
+    "supportsAsync" : true, 
+    "supportsPercentileAnalytic" : true
+  }, 
+  "queryBinsCapabilities" : {
+    "supportsAsync" : true, 
+    "supportsAutoIntervalBin" : true, 
+    "supportsFixedIntervalBin" : true, 
+    "supportsFixedBoundariesBin" : true, 
+    "supportsDateBin" : true, 
+    "supportsClassificationBin" : true, 
+    "supportsStackBy" : true, 
+    "supportsSplitBy" : true, 
+    "supportsFirstDayOfWeek" : true, 
+    "supportsSnapToData" : true, 
+    "supportsReturnFullIntervalBin" : true, 
+    "supportsReturnStackValueRange" : true, 
+    "supportsNormalization" : true, 
+    "supportedStatisticTypes" : [
+      "COUNT", 
+      "SUM", 
+      "AVG", 
+      "VAR", 
+      "STDDEV", 
+      "MIN", 
+      "MAX", 
+      "PERCENTILE_CONT", 
+      "PERCENTILE_DISC", 
+      "APPROX_PERCENTILE_CONT", 
+      "APPROX_PERCENTILE_DISC", 
+      "CentroidAggregate", 
+      "EnvelopeAggregate", 
+      "ConvexHullAggregate"
+    ], 
+    "supportedNormalizationTypes" : [
+      "boxCox", 
+      "field", 
+      "inverse", 
+      "log", 
+      "naturalLog", 
+      "percentOfTotal", 
+      "squareRoot"
+    ]
+  }, 
+  "supportedOperationsWithCollation" : "query,addField,updateField", 
+  "advancedEditingCapabilities" : {
+    "supportedSqlFormatsInCalculate" : [
+      "standard"
+    ], 
+    "supportsAsyncApplyEdits" : true, 
+    "supportsReturnEditResults" : true, 
+    "supportsApplyEditsbyUploadID" : true, 
+    "supportedApplyEditsUploadIDFormats" : "JSON,PBF", 
+    "supportsTranslation" : false, 
+    "supportsMaxTranslations" : 10
+  }, 
+  "infoInEstimates" : [
+    "extent", 
+    "count"
+  ], 
+  "useStandardizedQueries" : true, 
+  "geometryType" : "esriGeometryPolygon", 
+  "minScale" : 0, 
+  "maxScale" : 0, 
+  "extent" : {
+    "xmin" : -11854647.383652382, 
+    "ymin" : 2983516.9392281114, 
+    "xmax" : -10410584.939276613, 
+    "ymax" : 4369698.1908761077, 
+    "spatialReference" : {
+      "wkid" : 102100, 
+      "latestWkid" : 3857
+    }
+  }, 
+  "spatialReference" : {
+    "wkid" : 102100, 
+    "latestWkid" : 3857
+  }, 
+  "drawingInfo":{"renderer":{"type":"uniqueValue","field1":"COMPANY_ABBREVIATION","uniqueValueGroups":[{"heading":"Company Abbreviation","classes":[{"label":"Bailey County Electric Coop","description":"Bailey County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[149,61,168,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Bailey County Electric Coop"]]},{"label":"Bandera Electric Coop","description":"Bandera Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[91,227,193,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Bandera Electric Coop"]]},{"label":"Bartlett Electric Coop","description":"Bartlett Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[143,105,56,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Bartlett Electric Coop"]]},{"label":"Big Country Electric Coop","description":"Big Country Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[200,230,80,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Big Country Electric Coop"]]},{"label":"Bluebonnet Electric Coop","description":"Bluebonnet Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[100,147,209,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Bluebonnet Electric Coop"]]},{"label":"Bowie-Cass Electric Coop","description":"Bowie-Cass Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[250,110,138,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Bowie-Cass Electric Coop"]]},{"label":"Central Texas Electric Coop","description":"Central Texas Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[63,143,59,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Central Texas Electric Coop"]]},{"label":"Cherokee County Electric Coop Assoc.","description":"Cherokee County Electric Coop Assoc.","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[130,81,109,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Cherokee County Electric Coop Assoc."]]},{"label":"CoServ Electric Coop","description":"CoServ Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[86,240,112,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["CoServ Electric Coop"]]},{"label":"Coleman County Electric Coop","description":"Coleman County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[54,128,111,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Coleman County Electric Coop"]]},{"label":"Comanche Electric Coop Assoc.","description":"Comanche Electric Coop Assoc.","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[92,115,242,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Comanche Electric Coop Assoc."]]},{"label":"Concho Valley Electric Coop","description":"Concho Valley Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[230,203,147,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Concho Valley Electric Coop"]]},{"label":"Deaf Smith Electric Coop","description":"Deaf Smith Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[52,52,130,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Deaf Smith Electric Coop"]]},{"label":"Deep East Texas Electric Coop","description":"Deep East Texas Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[237,157,212,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Deep East Texas Electric Coop"]]},{"label":"Fannin County Electric Coop","description":"Fannin County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[247,150,89,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Fannin County Electric Coop"]]},{"label":"Farmers Electric Coop (NM)","description":"Farmers Electric Coop (NM)","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[144,210,232,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Farmers Electric Coop (NM)"]]},{"label":"Farmers Electric Coop (TX)","description":"Farmers Electric Coop (TX)","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[185,247,158,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Farmers Electric Coop (TX)"]]},{"label":"Fayette Electric Coop","description":"Fayette Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[250,87,201,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Fayette Electric Coop"]]},{"label":"Fort Belknap Electric Coop","description":"Fort Belknap Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[81,114,135,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Fort Belknap Electric Coop"]]},{"label":"Grayson-Collin Electric Coop","description":"Grayson-Collin Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[163,132,196,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Grayson-Collin Electric Coop"]]},{"label":"Greenbelt Electric Coop","description":"Greenbelt Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[154,161,66,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Greenbelt Electric Coop"]]},{"label":"Guadalupe Valley Electric Coop","description":"Guadalupe Valley Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[232,86,240,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Guadalupe Valley Electric Coop"]]},{"label":"HILCO Electric Coop","description":"HILCO Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[71,204,124,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["HILCO Electric Coop"]]},{"label":"Hamilton County Electric Coop","description":"Hamilton County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[186,122,250,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Hamilton County Electric Coop"]]},{"label":"Harmon Electric","description":"Harmon Electric","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[153,55,122,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Harmon Electric"]]},{"label":"Heart of Texas Electric Coop","description":"Heart of Texas Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[242,156,150,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Heart of Texas Electric Coop"]]},{"label":"Houston County Electric Coop","description":"Houston County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[103,130,86,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Houston County Electric Coop"]]},{"label":"J-A-C Electric Coop","description":"J-A-C Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[250,233,122,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["J-A-C Electric Coop"]]},{"label":"Jackson Electric Coop","description":"Jackson Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[137,147,240,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Jackson Electric Coop"]]},{"label":"Jasper-Newton Electric Coop","description":"Jasper-Newton Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[136,191,90,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Jasper-Newton Electric Coop"]]},{"label":"Karnes Electric Coop","description":"Karnes Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[171,68,84,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Karnes Electric Coop"]]},{"label":"Lamar Electric Coop","description":"Lamar Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[158,179,116,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Lamar Electric Coop"]]},{"label":"Lamb County Electric Coop","description":"Lamb County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[237,115,102,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Lamb County Electric Coop"]]},{"label":"Lea County Electric Coop","description":"Lea County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[84,179,175,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Lea County Electric Coop"]]},{"label":"Lighthouse Electric Coop","description":"Lighthouse Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[143,97,86,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Lighthouse Electric Coop"]]},{"label":"Lyntegar Electric Coop","description":"Lyntegar Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[91,176,138,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Lyntegar Electric Coop"]]},{"label":"Magic Valley Electric Coop","description":"Magic Valley Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[189,115,83,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Magic Valley Electric Coop"]]},{"label":"Medina Electric Coop","description":"Medina Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[75,98,191,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Medina Electric Coop"]]},{"label":"MidSouth Electric Coop","description":"MidSouth Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[191,150,117,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["MidSouth Electric Coop"]]},{"label":"Navarro County Electric Coop","description":"Navarro County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[209,111,207,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Navarro County Electric Coop"]]},{"label":"Navasota Valley Electric Coop","description":"Navasota Valley Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[240,86,160,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Navasota Valley Electric Coop"]]},{"label":"North Plains Electric Coop","description":"North Plains Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[212,164,93,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["North Plains Electric Coop"]]},{"label":"Nueces Electric Coop","description":"Nueces Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[201,117,135,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Nueces Electric Coop"]]},{"label":"Panola-Harrison Electric Coop","description":"Panola-Harrison Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[95,93,156,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Panola-Harrison Electric Coop"]]},{"label":"Pedernales Electric Coop","description":"Pedernales Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[126,79,158,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Pedernales Electric Coop"]]},{"label":"PenTex Energy","description":"PenTex Energy","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[146,245,88,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["PenTex Energy"]]},{"label":"Rio Grande Electric Coop","description":"Rio Grande Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[85,232,237,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Rio Grande Electric Coop"]]},{"label":"Rita Blanca Electric Coop","description":"Rita Blanca Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[128,160,191,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Rita Blanca Electric Coop"]]},{"label":"Rusk County Electric Coop","description":"Rusk County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[78,167,194,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Rusk County Electric Coop"]]},{"label":"Sam Houston Electric Coop","description":"Sam Houston Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[179,70,113,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Sam Houston Electric Coop"]]},{"label":"San Bernard Electric Coop","description":"San Bernard Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[91,73,196,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["San Bernard Electric Coop"]]},{"label":"San Patricio Electric Coop","description":"San Patricio Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[250,201,87,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["San Patricio Electric Coop"]]},{"label":"South Plains Electric Coop","description":"South Plains Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[144,214,154,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["South Plains Electric Coop"]]},{"label":"Southwest Arkansas Electric Coop","description":"Southwest Arkansas Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[209,159,245,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Southwest Arkansas Electric Coop"]]},{"label":"Southwest Rural Electric Assoc.","description":"Southwest Rural Electric Assoc.","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[52,130,87,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Southwest Rural Electric Assoc."]]},{"label":"Southwest Texas Electric Coop","description":"Southwest Texas Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[153,78,64,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Southwest Texas Electric Coop"]]},{"label":"Southwestern Electric Coop","description":"Southwestern Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[116,247,151,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Southwestern Electric Coop"]]},{"label":"Swisher Electric Coop","description":"Swisher Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[134,135,73,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Swisher Electric Coop"]]},{"label":"Taylor Electric Coop","description":"Taylor Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[196,98,167,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Taylor Electric Coop"]]},{"label":"Tri-County Electric Coop (OK)","description":"Tri-County Electric Coop (OK)","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[150,242,221,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Tri-County Electric Coop (OK)"]]},{"label":"Tri-County Electric Coop (TX)","description":"Tri-County Electric Coop (TX)","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[160,100,163,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Tri-County Electric Coop (TX)"]]},{"label":"Trinity Valley Electric Coop","description":"Trinity Valley Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[85,181,81,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Trinity Valley Electric Coop"]]},{"label":"United Cooperative Services","description":"United Cooperative Services","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[55,100,145,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["United Cooperative Services"]]},{"label":"Upshur Rural Electric Coop","description":"Upshur Rural Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[220,240,161,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Upshur Rural Electric Coop"]]},{"label":"Victoria Electric Coop","description":"Victoria Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[160,112,204,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Victoria Electric Coop"]]},{"label":"Wharton County Electric Coop","description":"Wharton County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[186,87,247,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Wharton County Electric Coop"]]},{"label":"Wise Electric Coop","description":"Wise Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[111,176,104,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Wise Electric Coop"]]},{"label":"Wood County Electric Coop","description":"Wood County Electric Coop","symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[201,187,75,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"values":[["Wood County Electric Coop"]]}]}],"uniqueValueInfos":[{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[149,61,168,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Bailey County Electric Coop","label":"Bailey County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[91,227,193,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Bandera Electric Coop","label":"Bandera Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[143,105,56,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Bartlett Electric Coop","label":"Bartlett Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[200,230,80,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Big Country Electric Coop","label":"Big Country Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[100,147,209,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Bluebonnet Electric Coop","label":"Bluebonnet Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[250,110,138,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Bowie-Cass Electric Coop","label":"Bowie-Cass Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[63,143,59,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Central Texas Electric Coop","label":"Central Texas Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[130,81,109,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Cherokee County Electric Coop Assoc.","label":"Cherokee County Electric Coop Assoc."},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[86,240,112,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"CoServ Electric Coop","label":"CoServ Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[54,128,111,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Coleman County Electric Coop","label":"Coleman County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[92,115,242,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Comanche Electric Coop Assoc.","label":"Comanche Electric Coop Assoc."},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[230,203,147,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Concho Valley Electric Coop","label":"Concho Valley Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[52,52,130,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Deaf Smith Electric Coop","label":"Deaf Smith Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[237,157,212,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Deep East Texas Electric Coop","label":"Deep East Texas Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[247,150,89,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Fannin County Electric Coop","label":"Fannin County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[144,210,232,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Farmers Electric Coop (NM)","label":"Farmers Electric Coop (NM)"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[185,247,158,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Farmers Electric Coop (TX)","label":"Farmers Electric Coop (TX)"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[250,87,201,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Fayette Electric Coop","label":"Fayette Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[81,114,135,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Fort Belknap Electric Coop","label":"Fort Belknap Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[163,132,196,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Grayson-Collin Electric Coop","label":"Grayson-Collin Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[154,161,66,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Greenbelt Electric Coop","label":"Greenbelt Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[232,86,240,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Guadalupe Valley Electric Coop","label":"Guadalupe Valley Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[71,204,124,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"HILCO Electric Coop","label":"HILCO Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[186,122,250,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Hamilton County Electric Coop","label":"Hamilton County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[153,55,122,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Harmon Electric","label":"Harmon Electric"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[242,156,150,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Heart of Texas Electric Coop","label":"Heart of Texas Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[103,130,86,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Houston County Electric Coop","label":"Houston County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[250,233,122,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"J-A-C Electric Coop","label":"J-A-C Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[137,147,240,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Jackson Electric Coop","label":"Jackson Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[136,191,90,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Jasper-Newton Electric Coop","label":"Jasper-Newton Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[171,68,84,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Karnes Electric Coop","label":"Karnes Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[158,179,116,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Lamar Electric Coop","label":"Lamar Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[237,115,102,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Lamb County Electric Coop","label":"Lamb County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[84,179,175,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Lea County Electric Coop","label":"Lea County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[143,97,86,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Lighthouse Electric Coop","label":"Lighthouse Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[91,176,138,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Lyntegar Electric Coop","label":"Lyntegar Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[189,115,83,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Magic Valley Electric Coop","label":"Magic Valley Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[75,98,191,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Medina Electric Coop","label":"Medina Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[191,150,117,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"MidSouth Electric Coop","label":"MidSouth Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[209,111,207,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Navarro County Electric Coop","label":"Navarro County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[240,86,160,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Navasota Valley Electric Coop","label":"Navasota Valley Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[212,164,93,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"North Plains Electric Coop","label":"North Plains Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[201,117,135,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Nueces Electric Coop","label":"Nueces Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[95,93,156,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Panola-Harrison Electric Coop","label":"Panola-Harrison Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[126,79,158,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Pedernales Electric Coop","label":"Pedernales Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[146,245,88,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"PenTex Energy","label":"PenTex Energy"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[85,232,237,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Rio Grande Electric Coop","label":"Rio Grande Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[128,160,191,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Rita Blanca Electric Coop","label":"Rita Blanca Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[78,167,194,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Rusk County Electric Coop","label":"Rusk County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[179,70,113,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Sam Houston Electric Coop","label":"Sam Houston Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[91,73,196,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"San Bernard Electric Coop","label":"San Bernard Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[250,201,87,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"San Patricio Electric Coop","label":"San Patricio Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[144,214,154,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"South Plains Electric Coop","label":"South Plains Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[209,159,245,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Southwest Arkansas Electric Coop","label":"Southwest Arkansas Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[52,130,87,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Southwest Rural Electric Assoc.","label":"Southwest Rural Electric Assoc."},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[153,78,64,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Southwest Texas Electric Coop","label":"Southwest Texas Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[116,247,151,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Southwestern Electric Coop","label":"Southwestern Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[134,135,73,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Swisher Electric Coop","label":"Swisher Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[196,98,167,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Taylor Electric Coop","label":"Taylor Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[150,242,221,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Tri-County Electric Coop (OK)","label":"Tri-County Electric Coop (OK)"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[160,100,163,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Tri-County Electric Coop (TX)","label":"Tri-County Electric Coop (TX)"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[85,181,81,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Trinity Valley Electric Coop","label":"Trinity Valley Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[55,100,145,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"United Cooperative Services","label":"United Cooperative Services"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[220,240,161,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Upshur Rural Electric Coop","label":"Upshur Rural Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[160,112,204,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Victoria Electric Coop","label":"Victoria Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[186,87,247,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Wharton County Electric Coop","label":"Wharton County Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[111,176,104,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Wise Electric Coop","label":"Wise Electric Coop"},{"symbol":{"type":"esriSFS","style":"esriSFSSolid","color":[201,187,75,255],"outline":{"type":"esriSLS","style":"esriSLSSolid","color":[110,110,110,255],"width":0.7}},"value":"Wood County Electric Coop","label":"Wood County Electric Coop"}],"fieldDelimiter":",","authoringInfo":{"colorRamp":{"type":"multipart","colorRamps":[{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[156,121,70,255],"toColor":[156,121,70,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[170,137,232,255],"toColor":[170,137,232,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[101,224,171,255],"toColor":[101,224,171,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[200,237,88,255],"toColor":[200,237,88,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[76,116,133,255],"toColor":[76,116,133,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[240,113,159,255],"toColor":[240,113,159,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[230,108,80,255],"toColor":[230,108,80,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[119,222,242,255],"toColor":[119,222,242,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[88,135,86,255],"toColor":[88,135,86,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[247,111,229,255],"toColor":[247,111,229,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[143,69,71,255],"toColor":[143,69,71,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[70,72,135,255],"toColor":[70,72,135,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[240,230,153,255],"toColor":[240,230,153,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[85,90,224,255],"toColor":[85,90,224,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[70,189,70,255],"toColor":[70,189,70,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[250,178,162,255],"toColor":[250,178,162,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[143,56,140,255],"toColor":[143,56,140,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[133,146,199,255],"toColor":[133,146,199,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[179,169,62,255],"toColor":[179,169,62,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[128,79,115,255],"toColor":[128,79,115,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[166,222,142,255],"toColor":[166,222,142,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[222,158,98,255],"toColor":[222,158,98,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[113,189,169,255],"toColor":[113,189,169,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[109,148,58,255],"toColor":[109,148,58,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[196,120,170,255],"toColor":[196,120,170,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[62,171,100,255],"toColor":[62,171,100,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[158,250,130,255],"toColor":[158,250,130,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[191,97,250,255],"toColor":[191,97,250,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[95,184,232,255],"toColor":[95,184,232,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[94,121,230,255],"toColor":[94,121,230,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[207,120,124,255],"toColor":[207,120,124,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[143,99,166,255],"toColor":[143,99,166,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[191,69,91,255],"toColor":[191,69,91,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[148,52,100,255],"toColor":[148,52,100,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[145,108,94,255],"toColor":[145,108,94,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[85,237,222,255],"toColor":[85,237,222,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[182,77,196,255],"toColor":[182,77,196,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[219,151,230,255],"toColor":[219,151,230,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[150,166,104,255],"toColor":[150,166,104,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[73,164,179,255],"toColor":[73,164,179,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[240,210,103,255],"toColor":[240,210,103,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[201,77,172,255],"toColor":[201,77,172,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[101,68,166,255],"toColor":[101,68,166,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[155,106,235,255],"toColor":[155,106,235,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[240,151,181,255],"toColor":[240,151,181,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[161,85,59,255],"toColor":[161,85,59,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[156,165,247,255],"toColor":[156,165,247,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[160,199,93,255],"toColor":[160,199,93,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[116,247,156,255],"toColor":[116,247,156,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[83,105,148,255],"toColor":[83,105,148,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[103,240,96,255],"toColor":[103,240,96,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[199,165,121,255],"toColor":[199,165,121,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[48,130,118,255],"toColor":[48,130,118,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[162,242,229,255],"toColor":[162,242,229,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[64,132,173,255],"toColor":[64,132,173,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[242,121,204,255],"toColor":[242,121,204,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[242,129,124,255],"toColor":[242,129,124,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[62,99,179,255],"toColor":[62,99,179,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[84,138,214,255],"toColor":[84,138,214,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[214,84,155,255],"toColor":[214,84,155,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[119,130,82,255],"toColor":[119,130,82,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[135,132,50,255],"toColor":[135,132,50,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[93,153,124,255],"toColor":[93,153,124,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[184,146,66,255],"toColor":[184,146,66,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[66,148,52,255],"toColor":[66,148,52,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[204,148,124,255],"toColor":[204,148,124,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[127,100,189,255],"toColor":[127,100,189,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[185,106,186,255],"toColor":[185,106,186,255]}]}}},"scaleSymbols":true,"transparency":50,"labelingInfo":[{"labelExpression":"[COMPANY_ABBREVIATION]","labelPlacement":"esriServerPolygonPlacementAlwaysHorizontal","multiPart":"labelPerPart","allowOverrun":true,"deconflictionStrategy":"dynamic","repeatLabel":false,"useClippedGeometry":false,"stackLabel":true,"stackAlignment":"dynamic","removeDuplicates":"none","stackRowLength":24,"useCodedValues":true,"maxScale":0,"minScale":3000000,"name":"Class 1","priority":-1,"symbol":{"type":"esriTS","color":[0,0,0,255],"backgroundColor":null,"borderLineColor":null,"borderLineSize":null,"verticalAlignment":"bottom","horizontalAlignment":"left","rightToLeft":false,"angle":0,"xoffset":0,"yoffset":0,"kerning":true,"haloColor":[255,255,255,255],"haloSize":1,"font":{"family":"AvenirNext LT Pro Medium","size":20,"style":"normal","weight":"bold","decoration":"none"}}}]}, 
+  "allowGeometryUpdates" : true, 
+  "trueCurveSupportMode" : "OGC", 
+  "supportedCurveTypes" : [
+    "esriGeometryCircularArc"
+  ], 
+  "supportedTrueCurvePbfFeatureEncodings" : [
+    "esriCompressedShapeBuffer", 
+    "esriDefault"
+  ], 
+  "allowTrueCurvesUpdates" : true, 
+  "onlyAllowTrueCurveUpdatesByTrueCurveClients" : true, 
+  "hasAttachments" : false, 
+  "htmlPopupType" : "esriServerHTMLPopupTypeAsHTMLText", 
+  "hasMetadata" : true, 
+  "hasM" : false, 
+  "hasZ" : false, 
+  "objectIdField" : "OBJECTID", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdField" : "", 
+  "typeIdField" : "COMPANY_ABBREVIATION", 
+  "collation" : {
+    "locale" : "neutral", 
+    "caseSensitive" : false, 
+    "accentSensitive" : true
+  }, 
+  "fields" : [
+    {
+      "name" : "OBJECTID", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "OBJECTID", 
+      "sqlType" : "sqlTypeOther", 
+      "nullable" : false, 
+      "editable" : false, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "COMPANY_NAME", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Company Name", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 50, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "COMPANY_ABBREVIATION", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Company Abbreviation", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 254, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "COMPANY_TYPE", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Company Type", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 14, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "COMPANY_WEBSITE", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Company Website", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 200, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "COMPANY_ELECTRIC_OUTAGES_MAPLINK", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Company Electric Outages Maplink", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 100, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "COMPANY_ENERGY_EFFICIENCY_WEBSITE", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Company Energy Efficiency Website", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 254, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "MAIN_PHONE", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Main Phone", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 20, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "OUTAGE_PHONE1", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Outage Phone1", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 50, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "OUTAGE_PHONE2", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Outage Phone2", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 50, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "ISO_RTO", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "GENERATION_TRANSMISSION_COOPERATIVE", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "G&T Coop", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "CCN_NO", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "CCN Number", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "COMMENTS", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Comments", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "DATA_SOURCE", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Data Source", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 50, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "DATA_SOURCE_DATE", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Data Source Date", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "nullable" : true, 
+      "editable" : true, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Shape__Area", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Shape__Area", 
+      "sqlType" : "sqlTypeDouble", 
+      "nullable" : true, 
+      "editable" : false, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Shape__Length", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Shape__Length", 
+      "sqlType" : "sqlTypeDouble", 
+      "nullable" : true, 
+      "editable" : false, 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "indexes" : [
+    {
+      "name" : "PK__COOP_DIS__F4B70D852A159456", 
+      "fields" : "OBJECTID", 
+      "isAscending" : true, 
+      "isUnique" : true, 
+      "description" : "", 
+      "indexType" : "Attribute"
+    }, 
+    {
+      "name" : "user_20691.COOP_DIST_COOP_DIST2_Shape_sidx", 
+      "fields" : "Shape", 
+      "isAscending" : true, 
+      "isUnique" : false, 
+      "description" : "", 
+      "indexType" : "Spatial"
+    }, 
+    {
+      "name" : "Shape__Area_Index", 
+      "fields" : "Shape__Area", 
+      "isAscending" : true, 
+      "isUnique" : false, 
+      "description" : "", 
+      "indexType" : "Attribute"
+    }, 
+    {
+      "name" : "Shape__Length_Index", 
+      "fields" : "Shape__Length", 
+      "isAscending" : true, 
+      "isUnique" : false, 
+      "description" : "", 
+      "indexType" : "Attribute"
+    }
+  ], 
+  "dateFieldsTimeReference" : {
+    "timeZone" : "UTC", 
+    "timeZoneIANA" : "Etc/UTC", 
+    "respectsDaylightSaving" : false
+  }, 
+  "preferredTimeReference" : null, 
+  "types" : [
+    {
+      "id" : "Bailey County Electric Coop", 
+      "name" : "Bailey County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Bailey County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Bailey County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Bandera Electric Coop", 
+      "name" : "Bandera Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Bandera Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Bandera Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Bartlett Electric Coop", 
+      "name" : "Bartlett Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Bartlett Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Bartlett Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Big Country Electric Coop", 
+      "name" : "Big Country Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Big Country Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Big Country Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Bluebonnet Electric Coop", 
+      "name" : "Bluebonnet Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Bluebonnet Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Bluebonnet Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Bowie-Cass Electric Coop", 
+      "name" : "Bowie-Cass Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Bowie-Cass Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Bowie-Cass Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Central Texas Electric Coop", 
+      "name" : "Central Texas Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Central Texas Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Central Texas Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Cherokee County Electric Coop Assoc.", 
+      "name" : "Cherokee County Electric Coop Assoc.", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Cherokee County Electric Coop Assoc.", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Cherokee County Electric Coop Assoc.", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "CoServ Electric Coop", 
+      "name" : "CoServ Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "CoServ Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "CoServ Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Coleman County Electric Coop", 
+      "name" : "Coleman County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Coleman County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Coleman County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Comanche Electric Coop Assoc.", 
+      "name" : "Comanche Electric Coop Assoc.", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Comanche Electric Coop Assoc.", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Comanche Electric Coop Assoc.", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Concho Valley Electric Coop", 
+      "name" : "Concho Valley Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Concho Valley Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Concho Valley Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Deaf Smith Electric Coop", 
+      "name" : "Deaf Smith Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Deaf Smith Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Deaf Smith Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Deep East Texas Electric Coop", 
+      "name" : "Deep East Texas Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Deep East Texas Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Deep East Texas Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Fannin County Electric Coop", 
+      "name" : "Fannin County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Fannin County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Fannin County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Farmers Electric Coop (NM)", 
+      "name" : "Farmers Electric Coop (NM)", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Farmers Electric Coop (NM)", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Farmers Electric Coop (NM)", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Farmers Electric Coop (TX)", 
+      "name" : "Farmers Electric Coop (TX)", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Farmers Electric Coop (TX)", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Farmers Electric Coop (TX)", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Fayette Electric Coop", 
+      "name" : "Fayette Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Fayette Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Fayette Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Fort Belknap Electric Coop", 
+      "name" : "Fort Belknap Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Fort Belknap Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Fort Belknap Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Grayson-Collin Electric Coop", 
+      "name" : "Grayson-Collin Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Grayson-Collin Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Grayson-Collin Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Greenbelt Electric Coop", 
+      "name" : "Greenbelt Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Greenbelt Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Greenbelt Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Guadalupe Valley Electric Coop", 
+      "name" : "Guadalupe Valley Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Guadalupe Valley Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Guadalupe Valley Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "HILCO Electric Coop", 
+      "name" : "HILCO Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "HILCO Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "HILCO Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Hamilton County Electric Coop", 
+      "name" : "Hamilton County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Hamilton County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Hamilton County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Harmon Electric", 
+      "name" : "Harmon Electric", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Harmon Electric", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Harmon Electric", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Heart of Texas Electric Coop", 
+      "name" : "Heart of Texas Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Heart of Texas Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Heart of Texas Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Houston County Electric Coop", 
+      "name" : "Houston County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Houston County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Houston County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "J-A-C Electric Coop", 
+      "name" : "J-A-C Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "J-A-C Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "J-A-C Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Jackson Electric Coop", 
+      "name" : "Jackson Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Jackson Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Jackson Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Jasper-Newton Electric Coop", 
+      "name" : "Jasper-Newton Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Jasper-Newton Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Jasper-Newton Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Karnes Electric Coop", 
+      "name" : "Karnes Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Karnes Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Karnes Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Lamar Electric Coop", 
+      "name" : "Lamar Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Lamar Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Lamar Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Lamb County Electric Coop", 
+      "name" : "Lamb County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Lamb County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Lamb County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Lea County Electric Coop", 
+      "name" : "Lea County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Lea County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Lea County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Lighthouse Electric Coop", 
+      "name" : "Lighthouse Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Lighthouse Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Lighthouse Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Lyntegar Electric Coop", 
+      "name" : "Lyntegar Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Lyntegar Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Lyntegar Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Magic Valley Electric Coop", 
+      "name" : "Magic Valley Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Magic Valley Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Magic Valley Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Medina Electric Coop", 
+      "name" : "Medina Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Medina Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Medina Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "MidSouth Electric Coop", 
+      "name" : "MidSouth Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "MidSouth Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "MidSouth Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Navarro County Electric Coop", 
+      "name" : "Navarro County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Navarro County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Navarro County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Navasota Valley Electric Coop", 
+      "name" : "Navasota Valley Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Navasota Valley Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Navasota Valley Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "North Plains Electric Coop", 
+      "name" : "North Plains Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "North Plains Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "North Plains Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Nueces Electric Coop", 
+      "name" : "Nueces Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Nueces Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Nueces Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Panola-Harrison Electric Coop", 
+      "name" : "Panola-Harrison Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Panola-Harrison Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Panola-Harrison Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Pedernales Electric Coop", 
+      "name" : "Pedernales Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Pedernales Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Pedernales Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "PenTex Energy", 
+      "name" : "PenTex Energy", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "PenTex Energy", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "PenTex Energy", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Rio Grande Electric Coop", 
+      "name" : "Rio Grande Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Rio Grande Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Rio Grande Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Rita Blanca Electric Coop", 
+      "name" : "Rita Blanca Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Rita Blanca Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Rita Blanca Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Rusk County Electric Coop", 
+      "name" : "Rusk County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Rusk County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Rusk County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Sam Houston Electric Coop", 
+      "name" : "Sam Houston Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Sam Houston Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Sam Houston Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "San Bernard Electric Coop", 
+      "name" : "San Bernard Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "San Bernard Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "San Bernard Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "San Patricio Electric Coop", 
+      "name" : "San Patricio Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "San Patricio Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "San Patricio Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "South Plains Electric Coop", 
+      "name" : "South Plains Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "South Plains Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "South Plains Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Southwest Arkansas Electric Coop", 
+      "name" : "Southwest Arkansas Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Southwest Arkansas Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Southwest Arkansas Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Southwest Rural Electric Assoc.", 
+      "name" : "Southwest Rural Electric Assoc.", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Southwest Rural Electric Assoc.", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Southwest Rural Electric Assoc.", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Southwest Texas Electric Coop", 
+      "name" : "Southwest Texas Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Southwest Texas Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Southwest Texas Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Southwestern Electric Coop", 
+      "name" : "Southwestern Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Southwestern Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Southwestern Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Swisher Electric Coop", 
+      "name" : "Swisher Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Swisher Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Swisher Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Taylor Electric Coop", 
+      "name" : "Taylor Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Taylor Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Taylor Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Tri-County Electric Coop (OK)", 
+      "name" : "Tri-County Electric Coop (OK)", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Tri-County Electric Coop (OK)", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Tri-County Electric Coop (OK)", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Tri-County Electric Coop (TX)", 
+      "name" : "Tri-County Electric Coop (TX)", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Tri-County Electric Coop (TX)", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Tri-County Electric Coop (TX)", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Trinity Valley Electric Coop", 
+      "name" : "Trinity Valley Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Trinity Valley Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Trinity Valley Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "United Cooperative Services", 
+      "name" : "United Cooperative Services", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "United Cooperative Services", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "United Cooperative Services", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Upshur Rural Electric Coop", 
+      "name" : "Upshur Rural Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Upshur Rural Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Upshur Rural Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Victoria Electric Coop", 
+      "name" : "Victoria Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Victoria Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Victoria Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Wharton County Electric Coop", 
+      "name" : "Wharton County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Wharton County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Wharton County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Wise Electric Coop", 
+      "name" : "Wise Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Wise Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Wise Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }, 
+    {
+      "id" : "Wood County Electric Coop", 
+      "name" : "Wood County Electric Coop", 
+      "domains" : 
+      {
+      }, 
+      "templates" : [
+        {
+          "name" : "Wood County Electric Coop", 
+          "description" : "", 
+          "drawingTool" : "esriFeatureEditToolPolygon", 
+          "prototype" : {
+            "attributes" : {
+              "DATA_SOURCE" : null, 
+              "DATA_SOURCE_DATE" : null, 
+              "COMPANY_NAME" : null, 
+              "COMPANY_ABBREVIATION" : "Wood County Electric Coop", 
+              "COMPANY_TYPE" : null, 
+              "COMPANY_WEBSITE" : null, 
+              "COMPANY_ELECTRIC_OUTAGES_MAPLINK" : null, 
+              "COMPANY_ENERGY_EFFICIENCY_WEBSITE" : null, 
+              "MAIN_PHONE" : null, 
+              "OUTAGE_PHONE1" : null, 
+              "OUTAGE_PHONE2" : null, 
+              "INDEPENDENT_SYSTEM_OPERATOR_REGIONAL_TRANSMISSION_ORGANIZATION" : null, 
+              "GENERATION_TRANSMISSION_COOPERATIVE" : null, 
+              "CCN_NO" : null, 
+              "COMMENTS" : null
+            }
+          }
+        }
+      ]
+    }
+  ], 
+  "templates" : [], 
+  "supportedQueryFormats" : "JSON, geoJSON, PBF", 
+  "supportedAppendFormats" : "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf", 
+  "supportedAppendSourceFilterFormats" : "sqlite,geoPackage,shapefile,filegdb,featureService", 
+  "supportedExportFormats" : "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet", 
+  "supportedConvertFileFormats" : "JSON,PBF,Parquet", 
+  "supportedConvertContentFormats" : "LayerEditCollection,FeatureCollection", 
+  "supportedSpatialRelationships" : [
+    "esriSpatialRelIntersects", 
+    "esriSpatialRelContains", 
+    "esriSpatialRelCrosses", 
+    "esriSpatialRelEnvelopeIntersects", 
+    "esriSpatialRelIndexIntersects", 
+    "esriSpatialRelOverlaps", 
+    "esriSpatialRelTouches", 
+    "esriSpatialRelWithin", 
+    "esriSpatialRelDisjoint", 
+    "esriSpatialRelRelation"
+  ], 
+  "guidFormat" : "", 
+  "supportsContingentValues" : true, 
+  "supportsEditingContingentValues" : true, 
+  "supportedContingentValuesFormats" : "JSON, PBF", 
+  "supportsFieldGroups" : true, 
+  "supportedSyncDataOptions" : 260, 
+  "hasStaticData" : false, 
+  "maxRecordCount" : 2000, 
+  "standardMaxRecordCount" : 2000, 
+  "maxIdsCount" : 1000000, 
+  "standardMaxRecordCountNoGeometry" : 32000, 
+  "tileMaxRecordCount" : 4000, 
+  "maxRecordCountFactor" : 1, 
+  "capabilities" : "Query"
+}

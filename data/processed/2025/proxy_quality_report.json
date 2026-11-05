@@ -1,0 +1,45 @@
+{
+  "year": 2025,
+  "status": "complete_proxy_for_county_comparison",
+  "county_count": 254,
+  "counties_with_utility_price_candidates": 248,
+  "statewide_fallback_count": 6,
+  "statewide_fallback_counties": [
+    "Crane County",
+    "Fort Bend County",
+    "Loving County",
+    "Ward County",
+    "Wichita County",
+    "Winkler County"
+  ],
+  "eligible_price_utilities": 89,
+  "linked_price_utilities": 70,
+  "county_utility_scenario_count": 596,
+  "counties_with_incomplete_priced_utility_coverage": 210,
+  "counties_with_single_priced_utility": 48,
+  "counties_where_facility_exceeds_all_candidate_industrial_sales": 91,
+  "affiliation_proxy_counts": {
+    "ercot_reported_only": 128,
+    "ercot_and_other_reported": 96,
+    "other_grid_reported_only": 30
+  },
+  "state_industrial_benchmark_usd_per_mwh": 63.5,
+  "priced_candidate_range_is_exhaustive": false,
+  "definitive_ercot_mapping_inferred": false,
+  "units": "USD/MWh; expenditure USD; 100 MW total facility demand; annual elapsed hours",
+  "input_sha256": {
+    "data/raw/geography/f8612025.zip": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396",
+    "data/raw/geography/epa_02_10_2025.html": "24f257aa54d0d5012cfda0748ea06b47b4e6e65421a5c636ebdccd78fdf83042"
+  },
+  "limitations": "Historical utility/state industrial average applied to 100 MW constant facility demand. County utility membership does not establish parcel availability, capacity, a quoted tariff, or an ERCOT load zone. Range covers priced candidates only; no utility or county consumption weights.",
+  "checks_passed": [
+    "254 unique string county FIPS and county-year keys",
+    "many-to-one utility price join",
+    "unique county-utility-year scenarios",
+    "no delivery-only price used as bundled price",
+    "reported BA components aggregated before price ratio",
+    "no cross-county consumption weights",
+    "no definite ERCOT footprint or load zone inferred",
+    "all counties have finite proxy cost endpoints"
+  ]
+}

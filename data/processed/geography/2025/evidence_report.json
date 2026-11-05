@@ -1,0 +1,14 @@
+{
+  "source": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+  "year": 2025,
+  "county_count": 254,
+  "utility_zone_rules_sha256": "6a7684da27a97c329a85f0dc458efd8b38f92206eadb83f91ef55b852cb72e59",
+  "texas_identified_utility_count": 150,
+  "withheld_county_utility_rows": 0,
+  "county_utility_rows": 978,
+  "proposed_county_zone_associations": 14,
+  "counties_with_candidates": 14,
+  "baseline_assignments_approved": 0,
+  "candidate_sets_exhaustive": false,
+  "manual_action": "Request a complete 2025 county/load-zone crosswalk and independent coverage evidence from ERCOT; see docs/ERCOT_DATA_REQUEST.md."
+}

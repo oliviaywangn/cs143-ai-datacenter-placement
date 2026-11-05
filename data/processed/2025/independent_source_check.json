@@ -1,0 +1,8 @@
+{
+  "check": "independent openpyxl/Decimal aggregation agrees with processed prices",
+  "zone_count": 8,
+  "intervals_per_zone": 8760,
+  "spring_hours_per_zone": 23,
+  "autumn_hours_per_zone": 25,
+  "annual_costs_match_raw_to_cent": true
+}

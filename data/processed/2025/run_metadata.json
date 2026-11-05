@@ -1,0 +1,29 @@
+{
+  "config": {
+    "year": 2025,
+    "facility_mw": 100,
+    "spike_thresholds": [
+      100,
+      500
+    ],
+    "raw_prices_dir": "data/raw/prices/{year}",
+    "county_gazetteer": "data/raw/reference/2025_Gaz_counties_national.zip",
+    "county_vintage": 2025,
+    "coverage_file": "data/mappings/county_coverage.csv",
+    "associations_file": "data/mappings/county_zone_evidence.csv",
+    "output_dir": "data/processed/{year}",
+    "max_download_attempts": 2,
+    "eia_proxy": {
+      "enabled": true,
+      "source_zip": "data/raw/geography/f861{year}.zip",
+      "state_price_table": "data/raw/geography/epa_02_10_{year}.html"
+    }
+  },
+  "python": "3.14.5 (v3.14.5:5607950ef23, May 10 2026, 07:38:09) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "pandas": "2.3.3",
+  "mapping_input_sha256": {
+    "data/mappings/county_coverage.csv": "a85fb101d414db53843b2347b4cf5015c2f611cb1f699795219bd7721455667b",
+    "data/mappings/county_zone_evidence.csv": "b43311b0b4faba1466ff2f32187a146ca06e24a2327d468d874e27db55d3a212"
+  }
+}

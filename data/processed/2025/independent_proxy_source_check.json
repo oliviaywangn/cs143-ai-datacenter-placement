@@ -1,0 +1,16 @@
+{
+  "check": "independent raw workbook Decimal costs agree to cent",
+  "year": 2025,
+  "counties": 254,
+  "county_utility_scenarios": 596,
+  "counties_with_utility_candidates": 248,
+  "state_fallback_counties": [
+    "Crane County",
+    "Fort Bend County",
+    "Loving County",
+    "Ward County",
+    "Wichita County",
+    "Winkler County"
+  ],
+  "utility_price_and_annual_cost_units_verified": true
+}

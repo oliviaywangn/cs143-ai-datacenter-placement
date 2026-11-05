@@ -1,0 +1,203 @@
+{
+  "objectIdFieldName" : "OBJECTID", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "geometryProperties" : 
+  {
+    "shapeAreaFieldName" : "Shape__Area", 
+    "shapeLengthFieldName" : "Shape__Length", 
+    "units" : "esriMeters"
+  }, 
+  "geometryType" : "esriGeometryPolygon", 
+  "spatialReference" : {
+    "wkt" : "PROJCS[\"Albers_Conical_Equal_Area\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Albers\"],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],PARAMETER[\"central_meridian\",-96.0],PARAMETER[\"standard_parallel_1\",29.5],PARAMETER[\"standard_parallel_2\",45.5],PARAMETER[\"latitude_of_origin\",23.0],UNIT[\"Meter\",1.0]]"
+  }, 
+  "fields" : [
+    {
+      "name" : "OBJECTID", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "OBJECTID", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "STATEFP", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "STATEFP", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 2, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "STATENS", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "STATENS", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 8, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "AFFGEOID", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "AFFGEOID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 11, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "GEOID", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "GEOID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 2, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "STUSPS", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "STUSPS", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 2, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "NAME", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "NAME", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 100, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "LSAD", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "LSAD", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 2, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "ALAND", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "ALAND", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "AWATER", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "AWATER", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Shape__Area", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Shape__Area", 
+      "sqlType" : "sqlTypeDouble", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Shape__Length", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Shape__Length", 
+      "sqlType" : "sqlTypeDouble", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "ZONE_NAME", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "ZONE NAME", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 256, 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "OBJECTID" : 1, 
+        "STATEFP" : "48", 
+        "STATENS" : "01779801", 
+        "AFFGEOID" : "0400000US48", 
+        "GEOID" : "48", 
+        "STUSPS" : "TX", 
+        "NAME" : "Houston", 
+        "LSAD" : "00", 
+        "ALAND" : 676653171537, 
+        "AWATER" : 19006305260, 
+        "Shape__Area" : 17254046233.314995, 
+        "Shape__Length" : 2924147.3476811857, 
+        "ZONE_NAME" : null
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 2, 
+        "STATEFP" : "48", 
+        "STATENS" : "01779801", 
+        "AFFGEOID" : "0400000US48", 
+        "GEOID" : "48", 
+        "STUSPS" : "TX", 
+        "NAME" : "North", 
+        "LSAD" : "00", 
+        "ALAND" : 676653171537, 
+        "AWATER" : 19006305260, 
+        "Shape__Area" : 116784030927.35139, 
+        "Shape__Length" : 2592676.5850525461, 
+        "ZONE_NAME" : null
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 3, 
+        "STATEFP" : "48", 
+        "STATENS" : "01779801", 
+        "AFFGEOID" : "0400000US48", 
+        "GEOID" : "48", 
+        "STUSPS" : "TX", 
+        "NAME" : "South", 
+        "LSAD" : "00", 
+        "ALAND" : 676653171537, 
+        "AWATER" : 19006305260, 
+        "Shape__Area" : 184329735576.01569, 
+        "Shape__Length" : 8632736.7121001128, 
+        "ZONE_NAME" : null
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 4, 
+        "STATEFP" : "48", 
+        "STATENS" : "01779801", 
+        "AFFGEOID" : "0400000US48", 
+        "GEOID" : "48", 
+        "STUSPS" : "TX", 
+        "NAME" : "West", 
+        "LSAD" : "00", 
+        "ALAND" : 676653171537, 
+        "AWATER" : 19006305260, 
+        "Shape__Area" : 266786852447.10486, 
+        "Shape__Length" : 3458760.1096598939, 
+        "ZONE_NAME" : null
+      }
+    }
+  ]
+}

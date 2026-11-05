@@ -1,0 +1,979 @@
+year,utility_id,utility_name,short_form,state,source_county,county_fips,county_name,utility_reports_ercot,utility_reports_other_grid,utility_reported_rtos,utility_reported_balancing_authorities,utility_affiliation_unknown,source_url
+2025,1015,Austin Energy,,TX,Travis,48453,Travis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1015,Austin Energy,,TX,Williamson,48491,Williamson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1169,Bailey County Elec Coop Assn,,TX,Bailey,48017,Bailey County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1169,Bailey County Elec Coop Assn,,TX,Castro,48069,Castro County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1169,Bailey County Elec Coop Assn,,TX,Cochran,48079,Cochran County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1169,Bailey County Elec Coop Assn,,TX,Lamb,48279,Lamb County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1169,Bailey County Elec Coop Assn,,TX,Parmer,48369,Parmer County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1175,"Bandera Electric Coop, Inc",,TX,Bandera,48019,Bandera County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1175,"Bandera Electric Coop, Inc",,TX,Bexar,48029,Bexar County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1175,"Bandera Electric Coop, Inc",,TX,Kendall,48259,Kendall County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1175,"Bandera Electric Coop, Inc",,TX,Kerr,48265,Kerr County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1175,"Bandera Electric Coop, Inc",,TX,Medina,48325,Medina County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1175,"Bandera Electric Coop, Inc",,TX,Real,48385,Real County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1175,"Bandera Electric Coop, Inc",,TX,Uvalde,48463,Uvalde County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1273,"Bartlett Electric Coop, Inc",,TX,Bell,48027,Bell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1273,"Bartlett Electric Coop, Inc",,TX,Burleson,48051,Burleson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1273,"Bartlett Electric Coop, Inc",,TX,Lee,48287,Lee County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1273,"Bartlett Electric Coop, Inc",,TX,Milam,48331,Milam County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1273,"Bartlett Electric Coop, Inc",,TX,Williamson,48491,Williamson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1287,City of Bartlett - (TX),Y,TX,Bell,48027,Bell County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1287,City of Bartlett - (TX),Y,TX,Williamson,48491,Williamson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1324,City of Bastrop - (TX),Y,TX,Bastrop,48021,Bastrop County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1519,City of Bellville - (TX),Y,TX,Austin,48015,Austin County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Borden,48033,Borden County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Fisher,48151,Fisher County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Garza,48169,Garza County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Haskell,48207,Haskell County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Jones,48253,Jones County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Kent,48263,Kent County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Mitchell,48335,Mitchell County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Nolan,48353,Nolan County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Scurry,48415,Scurry County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Shackelford,48417,Shackelford County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Stonewall,48433,Stonewall County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1591,"Big Country Electric Coop, Inc",,TX,Throckmorton,48447,Throckmorton County,True,True,ERCOT|Other|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Austin,48015,Austin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Bastrop,48021,Bastrop County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Burleson,48051,Burleson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Caldwell,48055,Caldwell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Colorado,48089,Colorado County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Fayette,48149,Fayette County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Gonzales,48177,Gonzales County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Guadalupe,48187,Guadalupe County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Hays,48209,Hays County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Lee,48287,Lee County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Milam,48331,Milam County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Travis,48453,Travis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Washington,48477,Washington County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1892,"Bluebonnet Electric Coop, Inc",,TX,Williamson,48491,Williamson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,1913,City of Boerne,Y,TX,Kendall,48259,Kendall County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2049,"Bowie-Cass Electric Coop, Inc",,TX,Bowie,48037,Bowie County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2049,"Bowie-Cass Electric Coop, Inc",,TX,Cass,48067,Cass County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2049,"Bowie-Cass Electric Coop, Inc",,TX,Franklin,48159,Franklin County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2049,"Bowie-Cass Electric Coop, Inc",,TX,Morris,48343,Morris County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2049,"Bowie-Cass Electric Coop, Inc",,TX,Red River,48387,Red River County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2049,"Bowie-Cass Electric Coop, Inc",,TX,Titus,48449,Titus County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2050,City of Bowie - (TX),Y,TX,Montague,48337,Montague County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2135,City of Brady - (TX),Y,TX,McCulloch,48307,McCulloch County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2194,City of Brenham - (TX),,TX,Washington,48477,Washington County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2210,City of Bridgeport - (TX),Y,TX,Wise,48497,Wise County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2404,City of Brownfield - (TX),Y,TX,Terry,48445,Terry County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2409,Brownsville Public Utilities Board,,TX,Cameron,48061,Cameron County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2442,City of Bryan - (TX),,TX,Brazos,48041,Brazos County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2442,City of Bryan - (TX),,TX,Burleson,48051,Burleson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2442,City of Bryan - (TX),,TX,Robertson,48395,Robertson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2559,City of Burnet - (TX),Y,TX,Burnet,48053,Burnet County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,2800,City of Caldwell,Y,TX,Burleson,48051,Burleson County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3168,City of Castroville - (TX),Y,TX,Medina,48325,Medina County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Aransas,48007,Aransas County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Atascosa,48013,Atascosa County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Bee,48025,Bee County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Brooks,48047,Brooks County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Caldwell,48055,Caldwell County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Calhoun,48057,Calhoun County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Cameron,48061,Cameron County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Colorado,48089,Colorado County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,DeWitt,48123,DeWitt County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Dimmit,48127,Dimmit County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Duval,48131,Duval County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Edwards,48137,Edwards County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Frio,48163,Frio County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Goliad,48175,Goliad County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Gonzales,48177,Gonzales County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Guadalupe,48187,Guadalupe County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Hidalgo,48215,Hidalgo County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Jackson,48239,Jackson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Jim Hogg,48247,Jim Hogg County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Jim Wells,48249,Jim Wells County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Karnes,48255,Karnes County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Kenedy,48261,Kenedy County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Kinney,48271,Kinney County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Kleberg,48273,Kleberg County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,La Salle,48283,La Salle County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Live Oak,48297,Live Oak County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Matagorda,48321,Matagorda County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Maverick,48323,Maverick County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,McMullen,48311,McMullen County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Medina,48325,Medina County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Nueces,48355,Nueces County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Real,48385,Real County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Refugio,48391,Refugio County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,San Patricio,48409,San Patricio County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Starr,48427,Starr County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Uvalde,48463,Uvalde County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Val Verde,48465,Val Verde County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Victoria,48469,Victoria County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Webb,48479,Webb County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Wharton,48481,Wharton County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Willacy,48489,Willacy County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Wilson,48493,Wilson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Zapata,48505,Zapata County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3278,AEP Texas Central Company,,TX,Zavala,48507,Zavala County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Blanco,48031,Blanco County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Gillespie,48171,Gillespie County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Kendall,48259,Kendall County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Kerr,48265,Kerr County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Kimble,48267,Kimble County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Llano,48299,Llano County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Mason,48319,Mason County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,McCulloch,48307,McCulloch County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Menard,48327,Menard County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,Real,48385,Real County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3282,"Central Texas Elec Coop, Inc",,TX,San Saba,48411,San Saba County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3470,Cherokee County Elec Coop Assn - (TX),,TX,Cherokee,48073,Cherokee County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3470,Cherokee County Elec Coop Assn - (TX),,TX,Nacogdoches,48347,Nacogdoches County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3470,Cherokee County Elec Coop Assn - (TX),,TX,Rusk,48401,Rusk County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3470,Cherokee County Elec Coop Assn - (TX),,TX,Smith,48423,Smith County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3923,City of Coleman - (TX),Y,TX,Coleman,48083,Coleman County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3938,"Coleman County Elec Coop, Inc",Y,TX,Brown,48049,Brown County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3938,"Coleman County Elec Coop, Inc",Y,TX,Callahan,48059,Callahan County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3938,"Coleman County Elec Coop, Inc",Y,TX,Coke,48081,Coke County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3938,"Coleman County Elec Coop, Inc",Y,TX,Coleman,48083,Coleman County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3938,"Coleman County Elec Coop, Inc",Y,TX,Concho,48095,Concho County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3938,"Coleman County Elec Coop, Inc",Y,TX,Runnels,48399,Runnels County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3938,"Coleman County Elec Coop, Inc",Y,TX,Taylor,48441,Taylor County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3938,"Coleman County Elec Coop, Inc",Y,TX,Tom Green,48451,Tom Green County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,3940,City of College Station - (TX),,TX,Brazos,48041,Brazos County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Coke,48081,Coke County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Concho,48095,Concho County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Glasscock,48173,Glasscock County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Irion,48235,Irion County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Mitchell,48335,Mitchell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Nolan,48353,Nolan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Reagan,48383,Reagan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Runnels,48399,Runnels County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Sterling,48431,Sterling County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4146,Concho Valley Elec Coop Inc,,TX,Tom Green,48451,Tom Green County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4262,Cooke County Elec Coop Assn,,TX,Cooke,48097,Cooke County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4262,Cooke County Elec Coop Assn,,TX,Denton,48121,Denton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4262,Cooke County Elec Coop Assn,,TX,Grayson,48181,Grayson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4262,Cooke County Elec Coop Assn,,TX,Montague,48337,Montague County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4262,Cooke County Elec Coop Assn,,TX,Wise,48497,Wise County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4295,Comanche County Elec Coop Assn,,TX,Brown,48049,Brown County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4295,Comanche County Elec Coop Assn,,TX,Callahan,48059,Callahan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4295,Comanche County Elec Coop Assn,,TX,Comanche,48093,Comanche County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4295,Comanche County Elec Coop Assn,,TX,Eastland,48133,Eastland County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4295,Comanche County Elec Coop Assn,,TX,Mills,48333,Mills County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4295,Comanche County Elec Coop Assn,,TX,Shackelford,48417,Shackelford County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4295,Comanche County Elec Coop Assn,,TX,Stephens,48429,Stephens County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4610,City of Cuero - (TX),Y,TX,DeWitt,48123,DeWitt County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4939,"Deaf Smith Electric Coop, Inc",,TX,Castro,48069,Castro County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4939,"Deaf Smith Electric Coop, Inc",,TX,Deaf Smith,48117,Deaf Smith County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4939,"Deaf Smith Electric Coop, Inc",,TX,Oldham,48359,Oldham County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4939,"Deaf Smith Electric Coop, Inc",,TX,Parmer,48369,Parmer County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4975,Deep East Texas Elec Coop Inc,,TX,Jasper,48241,Jasper County,True,True,ERCOT|SPP,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4975,Deep East Texas Elec Coop Inc,,TX,Nacogdoches,48347,Nacogdoches County,True,True,ERCOT|SPP,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4975,Deep East Texas Elec Coop Inc,,TX,Newton,48351,Newton County,True,True,ERCOT|SPP,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4975,Deep East Texas Elec Coop Inc,,TX,Panola,48365,Panola County,True,True,ERCOT|SPP,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4975,Deep East Texas Elec Coop Inc,,TX,Rusk,48401,Rusk County,True,True,ERCOT|SPP,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4975,Deep East Texas Elec Coop Inc,,TX,Sabine,48403,Sabine County,True,True,ERCOT|SPP,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4975,Deep East Texas Elec Coop Inc,,TX,San Augustine,48405,San Augustine County,True,True,ERCOT|SPP,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,4975,Deep East Texas Elec Coop Inc,,TX,Shelby,48419,Shelby County,True,True,ERCOT|SPP,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5063,City of Denton - (TX),,TX,Denton,48121,Denton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5078,"Denton County Elec Coop, Inc",,TX,Collin,48085,Collin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5078,"Denton County Elec Coop, Inc",,TX,Cooke,48097,Cooke County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5078,"Denton County Elec Coop, Inc",,TX,Denton,48121,Denton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5078,"Denton County Elec Coop, Inc",,TX,Grayson,48181,Grayson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5078,"Denton County Elec Coop, Inc",,TX,Tarrant,48439,Tarrant County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5078,"Denton County Elec Coop, Inc",,TX,Wise,48497,Wise County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5701,El Paso Electric Co,,TX,Culberson,48109,Culberson County,False,True,Other,EPE,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5701,El Paso Electric Co,,TX,El Paso,48141,El Paso County,False,True,Other,EPE,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5701,El Paso Electric Co,,TX,Hudspeth,48229,Hudspeth County,False,True,Other,EPE,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,5744,City of Electra - (TX),Y,TX,Wichita,48485,Wichita County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6173,Fannin County Electric Coop,,TX,Collin,48085,Collin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6173,Fannin County Electric Coop,,TX,Fannin,48147,Fannin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6173,Fannin County Electric Coop,,TX,Grayson,48181,Grayson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6173,Fannin County Electric Coop,,TX,Hunt,48231,Hunt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6173,Fannin County Electric Coop,,TX,Lamar,48277,Lamar County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Collin,48085,Collin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Dallas,48113,Dallas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Delta,48119,Delta County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Fannin,48147,Fannin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Franklin,48159,Franklin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Hopkins,48223,Hopkins County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Hunt,48231,Hunt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Kaufman,48257,Kaufman County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Rains,48379,Rains County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Rockwall,48397,Rockwall County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Van Zandt,48467,Van Zandt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6182,"Farmers Electric Coop, Inc - (TX)",,TX,Wood,48499,Wood County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6183,"Fayette Electric Coop, Inc",,TX,Austin,48015,Austin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6183,"Fayette Electric Coop, Inc",,TX,Bastrop,48021,Bastrop County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6183,"Fayette Electric Coop, Inc",,TX,Colorado,48089,Colorado County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6183,"Fayette Electric Coop, Inc",,TX,Fayette,48149,Fayette County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6183,"Fayette Electric Coop, Inc",,TX,Gonzales,48177,Gonzales County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6183,"Fayette Electric Coop, Inc",,TX,Lavaca,48285,Lavaca County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6183,"Fayette Electric Coop, Inc",,TX,Lee,48287,Lee County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6183,"Fayette Electric Coop, Inc",,TX,Washington,48477,Washington County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6198,"Farmers Electric Coop, Inc - (NM)",,TX,Deaf Smith,48117,Deaf Smith County,False,False,,,True,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6198,"Farmers Electric Coop, Inc - (NM)",,TX,Oldham,48359,Oldham County,False,False,,,True,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6198,"Farmers Electric Coop, Inc - (NM)",,TX,Parmer,48369,Parmer County,False,False,,,True,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6203,City of Farmersville - (TX),Y,TX,Collin,48085,Collin County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6396,City of Flatonia - (TX),Y,TX,Fayette,48149,Fayette County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6396,City of Flatonia - (TX),Y,TX,Gonzales,48177,Gonzales County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6427,City of Floresville,,TX,Karnes,48255,Karnes County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6427,City of Floresville,,TX,Wilson,48493,Wilson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6472,City of Floydada - (TX),Y,TX,Floyd,48153,Floyd County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6611,Fort Belknap Electric Coop Inc,Y,TX,Archer,48009,Archer County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6611,Fort Belknap Electric Coop Inc,Y,TX,Jack,48237,Jack County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6611,Fort Belknap Electric Coop Inc,Y,TX,Palo Pinto,48363,Palo Pinto County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6611,Fort Belknap Electric Coop Inc,Y,TX,Shackelford,48417,Shackelford County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6611,Fort Belknap Electric Coop Inc,Y,TX,Stephens,48429,Stephens County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6611,Fort Belknap Electric Coop Inc,Y,TX,Throckmorton,48447,Throckmorton County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6611,Fort Belknap Electric Coop Inc,Y,TX,Young,48503,Young County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6758,City of Fredericksburg - (TX),Y,TX,Gillespie,48171,Gillespie County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,6958,City of Garland - (TX),,TX,Dallas,48113,Dallas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7129,City of Georgetown - (TX),,TX,Williamson,48491,Williamson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7184,City of Giddings - (TX),Y,TX,Lee,48287,Lee County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7368,City of Goldthwaite - (TX),Y,TX,Mills,48333,Mills County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7370,City of Gonzales - (TX),Y,TX,Gonzales,48177,Gonzales County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7419,City of Goldsmith - (TX),Y,TX,Ector,48135,Ector County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7480,City of Granbury - (TX),Y,TX,Hood,48221,Hood County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7559,"Grayson-Collin Elec Coop, Inc",,TX,Collin,48085,Collin County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7559,"Grayson-Collin Elec Coop, Inc",,TX,Cooke,48097,Cooke County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7559,"Grayson-Collin Elec Coop, Inc",,TX,Fannin,48147,Fannin County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7559,"Grayson-Collin Elec Coop, Inc",,TX,Grayson,48181,Grayson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Armstrong,48011,Armstrong County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Childress,48075,Childress County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Collingsworth,48087,Collingsworth County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Donley,48129,Donley County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Gray,48179,Gray County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Hemphill,48211,Hemphill County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Randall,48381,Randall County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Roberts,48393,Roberts County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7561,"Greenbelt Electric Coop, Inc",,TX,Wheeler,48483,Wheeler County,True,True,SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7634,City of Greenville - (TX),,TX,Hunt,48231,Hunt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Bexar,48029,Bexar County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Caldwell,48055,Caldwell County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Comal,48091,Comal County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,DeWitt,48123,DeWitt County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Fayette,48149,Fayette County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Goliad,48175,Goliad County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Gonzales,48177,Gonzales County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Guadalupe,48187,Guadalupe County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Jackson,48239,Jackson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Karnes,48255,Karnes County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Lavaca,48285,Lavaca County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Victoria,48469,Victoria County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7752,Guadalupe Valley Elec Coop Inc,,TX,Wilson,48493,Wilson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7958,City of Hallettsville - (TX),Y,TX,Lavaca,48285,Lavaca County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7979,Hamilton County Elec Coop Assn,,TX,Comanche,48093,Comanche County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7979,Hamilton County Elec Coop Assn,,TX,Coryell,48099,Coryell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7979,Hamilton County Elec Coop Assn,,TX,Hamilton,48193,Hamilton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7979,Hamilton County Elec Coop Assn,,TX,Lampasas,48281,Lampasas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7979,Hamilton County Elec Coop Assn,,TX,Llano,48299,Llano County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7979,Hamilton County Elec Coop Assn,,TX,Mills,48333,Mills County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,7979,Hamilton County Elec Coop Assn,,TX,San Saba,48411,San Saba County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8183,Harmon Electric Assn Inc,Y,TX,Childress,48075,Childress County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8183,Harmon Electric Assn Inc,Y,TX,Hardeman,48197,Hardeman County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8359,City of Hearne - (TX),Y,TX,Robertson,48395,Robertson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8432,City of Hemphill - (TX),Y,TX,Sabine,48403,Sabine County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8435,City of Hempstead - (TX),Y,TX,Waller,48473,Waller County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8620,"HILCO Electric Cooperative, Inc.",,TX,Dallas,48113,Dallas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8620,"HILCO Electric Cooperative, Inc.",,TX,Ellis,48139,Ellis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8620,"HILCO Electric Cooperative, Inc.",,TX,Hill,48217,Hill County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8620,"HILCO Electric Cooperative, Inc.",,TX,Johnson,48251,Johnson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8620,"HILCO Electric Cooperative, Inc.",,TX,McLennan,48309,McLennan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8801,City of Hondo - (TX),Y,TX,Medina,48325,Medina County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Anderson,48001,Anderson County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Angelina,48005,Angelina County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Cherokee,48073,Cherokee County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Freestone,48161,Freestone County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Houston,48225,Houston County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Leon,48289,Leon County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Madison,48313,Madison County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Trinity,48455,Trinity County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8898,Houston County Elec Coop Inc,,TX,Walker,48471,Walker County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Austin,48015,Austin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Brazoria,48039,Brazoria County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Chambers,48071,Chambers County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Colorado,48089,Colorado County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Fort Bend,48157,Fort Bend County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Galveston,48167,Galveston County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Harris,48201,Harris County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Liberty,48291,Liberty County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Matagorda,48321,Matagorda County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Montgomery,48339,Montgomery County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Waller,48473,Waller County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,8901,CenterPoint Energy,,TX,Wharton,48481,Wharton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9422,J-A-C Electric Coop Inc,Y,TX,Archer,48009,Archer County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9422,J-A-C Electric Coop Inc,Y,TX,Clay,48077,Clay County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9422,J-A-C Electric Coop Inc,Y,TX,Jack,48237,Jack County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9422,J-A-C Electric Coop Inc,Y,TX,Montague,48337,Montague County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9590,"Jackson Electric Coop, Inc - (TX)",,TX,Brazoria,48039,Brazoria County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9590,"Jackson Electric Coop, Inc - (TX)",,TX,Calhoun,48057,Calhoun County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9590,"Jackson Electric Coop, Inc - (TX)",,TX,Jackson,48239,Jackson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9590,"Jackson Electric Coop, Inc - (TX)",,TX,Lavaca,48285,Lavaca County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9590,"Jackson Electric Coop, Inc - (TX)",,TX,Matagorda,48321,Matagorda County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9590,"Jackson Electric Coop, Inc - (TX)",,TX,Wharton,48481,Wharton County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9664,City of Jasper - (TX),Y,TX,Jasper,48241,Jasper County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9668,"Jasper-Newton Elec Coop, Inc",,TX,Angelina,48005,Angelina County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9668,"Jasper-Newton Elec Coop, Inc",,TX,Jasper,48241,Jasper County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9668,"Jasper-Newton Elec Coop, Inc",,TX,Newton,48351,Newton County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9668,"Jasper-Newton Elec Coop, Inc",,TX,Orange,48361,Orange County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,9668,"Jasper-Newton Elec Coop, Inc",,TX,Sabine,48403,Sabine County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Atascosa,48013,Atascosa County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Bee,48025,Bee County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Bexar,48029,Bexar County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,DeWitt,48123,DeWitt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Frio,48163,Frio County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Goliad,48175,Goliad County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Karnes,48255,Karnes County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,La Salle,48283,La Salle County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Live Oak,48297,Live Oak County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,McMullen,48311,McMullen County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Medina,48325,Medina County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10009,Karnes Electric Coop Inc,,TX,Wilson,48493,Wilson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10359,Kirbyville Light & Power Co,Y,TX,Jasper,48241,Jasper County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10532,City of La Grange - (TX),Y,TX,Fayette,48149,Fayette County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10625,"Lamb County Electric Coop, Inc",,TX,Bailey,48017,Bailey County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10625,"Lamb County Electric Coop, Inc",,TX,Castro,48069,Castro County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10625,"Lamb County Electric Coop, Inc",,TX,Cochran,48079,Cochran County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10625,"Lamb County Electric Coop, Inc",,TX,Hale,48189,Hale County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10625,"Lamb County Electric Coop, Inc",,TX,Hockley,48219,Hockley County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10625,"Lamb County Electric Coop, Inc",,TX,Lamb,48279,Lamb County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10649,Lamar County Elec Coop Assn,,TX,Delta,48119,Delta County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10649,Lamar County Elec Coop Assn,,TX,Fannin,48147,Fannin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10649,Lamar County Elec Coop Assn,,TX,Lamar,48277,Lamar County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10649,Lamar County Elec Coop Assn,,TX,Red River,48387,Red River County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10656,City of Lampasas - (TX),Y,TX,Lampasas,48281,Lampasas County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10817,"Lea County Electric Coop, Inc - (NM)",,TX,Cochran,48079,Cochran County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10817,"Lea County Electric Coop, Inc - (NM)",,TX,Gaines,48165,Gaines County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10817,"Lea County Electric Coop, Inc - (NM)",,TX,Yoakum,48501,Yoakum County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10969,City of Lexington - (TX),Y,TX,Lee,48287,Lee County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,10982,City of Liberty - (TX),Y,TX,Liberty,48291,Liberty County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Briscoe,48045,Briscoe County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Childress,48075,Childress County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Collingsworth,48087,Collingsworth County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Cottle,48101,Cottle County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Crosby,48107,Crosby County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Dickens,48125,Dickens County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Donley,48129,Donley County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Floyd,48153,Floyd County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Hale,48189,Hale County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Hall,48191,Hall County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Motley,48345,Motley County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11014,"Lighthouse Electric Coop, Inc",,TX,Swisher,48437,Swisher County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11097,City of Livingston - (TX),Y,TX,Polk,48373,Polk County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11103,City of Llano - (TX),Y,TX,Llano,48299,Llano County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11119,City of Lockhart - (TX),Y,TX,Caldwell,48055,Caldwell County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11292,City of Lubbock - (TX),,TX,Lubbock,48303,Lubbock County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11316,City of Luling - (TX),Y,TX,Caldwell,48055,Caldwell County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Andrews,48003,Andrews County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Borden,48033,Borden County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Dawson,48115,Dawson County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Gaines,48165,Gaines County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Garza,48169,Garza County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Hockley,48219,Hockley County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Howard,48227,Howard County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Lubbock,48303,Lubbock County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Lynn,48305,Lynn County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Martin,48317,Martin County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Terry,48445,Terry County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11364,"Lyntegar Electric Coop, Inc",,TX,Yoakum,48501,Yoakum County,True,True,ERCOT|SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11501,Magic Valley Electric Coop Inc,,TX,Brooks,48047,Brooks County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11501,Magic Valley Electric Coop Inc,,TX,Cameron,48061,Cameron County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11501,Magic Valley Electric Coop Inc,,TX,Hidalgo,48215,Hidalgo County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11501,Magic Valley Electric Coop Inc,,TX,Kenedy,48261,Kenedy County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11501,Magic Valley Electric Coop Inc,,TX,Starr,48427,Starr County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11501,Magic Valley Electric Coop Inc,,TX,Willacy,48489,Willacy County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,11793,City of Mason - (TX),Y,TX,Mason,48319,Mason County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Atascosa,48013,Atascosa County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Brooks,48047,Brooks County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Dimmit,48127,Dimmit County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Duval,48131,Duval County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Edwards,48137,Edwards County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Frio,48163,Frio County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Jim Hogg,48247,Jim Hogg County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Kinney,48271,Kinney County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,La Salle,48283,La Salle County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,McMullen,48311,McMullen County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Medina,48325,Medina County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Real,48385,Real County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Starr,48427,Starr County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Uvalde,48463,Uvalde County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Webb,48479,Webb County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Zapata,48505,Zapata County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12268,"Medina Electric Coop, Inc",,TX,Zavala,48507,Zavala County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12452,Mid-South Electric Coop Assn,,TX,Brazos,48041,Brazos County,True,True,ERCOT|MISO,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12452,Mid-South Electric Coop Assn,,TX,Grimes,48185,Grimes County,True,True,ERCOT|MISO,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12452,Mid-South Electric Coop Assn,,TX,Madison,48313,Madison County,True,True,ERCOT|MISO,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12452,Mid-South Electric Coop Assn,,TX,Montgomery,48339,Montgomery County,True,True,ERCOT|MISO,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12452,Mid-South Electric Coop Assn,,TX,Walker,48471,Walker County,True,True,ERCOT|MISO,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,12452,Mid-South Electric Coop Assn,,TX,Waller,48473,Waller County,True,True,ERCOT|MISO,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13025,City of Moulton - (TX),Y,TX,Lavaca,48285,Lavaca County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13332,"Navarro County Elec Coop, Inc",,TX,Ellis,48139,Ellis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13332,"Navarro County Elec Coop, Inc",,TX,Freestone,48161,Freestone County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13332,"Navarro County Elec Coop, Inc",,TX,Hill,48217,Hill County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13332,"Navarro County Elec Coop, Inc",,TX,Limestone,48293,Limestone County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13332,"Navarro County Elec Coop, Inc",,TX,Navarro,48349,Navarro County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13418,City of New Braunfels - (TX),,TX,Comal,48091,Comal County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13418,City of New Braunfels - (TX),,TX,Guadalupe,48187,Guadalupe County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13603,City of Newton - (TX),Y,TX,Newton,48351,Newton County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13757,North Plains Electric Coop Inc,,TX,Hansford,48195,Hansford County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13757,North Plains Electric Coop Inc,,TX,Hemphill,48211,Hemphill County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13757,North Plains Electric Coop Inc,,TX,Hutchinson,48233,Hutchinson County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13757,North Plains Electric Coop Inc,,TX,Lipscomb,48295,Lipscomb County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13757,North Plains Electric Coop Inc,,TX,Ochiltree,48357,Ochiltree County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13757,North Plains Electric Coop Inc,,TX,Roberts,48393,Roberts County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13757,North Plains Electric Coop Inc,,TX,Wheeler,48483,Wheeler County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13830,Nueces Electric Cooperative,,TX,Brooks,48047,Brooks County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13830,Nueces Electric Cooperative,,TX,Duval,48131,Duval County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13830,Nueces Electric Cooperative,,TX,Jim Wells,48249,Jim Wells County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13830,Nueces Electric Cooperative,,TX,Kenedy,48261,Kenedy County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13830,Nueces Electric Cooperative,,TX,Kleberg,48273,Kleberg County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13830,Nueces Electric Cooperative,,TX,Live Oak,48297,Live Oak County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13830,Nueces Electric Cooperative,,TX,McMullen,48311,McMullen County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,13830,Nueces Electric Cooperative,,TX,Nueces,48355,Nueces County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14424,"Panola-Harrison Elec Coop, Inc",,TX,Harrison,48203,Harrison County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14424,"Panola-Harrison Elec Coop, Inc",,TX,Panola,48365,Panola County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Bell,48027,Bell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Bexar,48029,Bexar County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Blanco,48031,Blanco County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Burnet,48053,Burnet County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Caldwell,48055,Caldwell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Comal,48091,Comal County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Edwards,48137,Edwards County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Gillespie,48171,Gillespie County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Guadalupe,48187,Guadalupe County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Hays,48209,Hays County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Kendall,48259,Kendall County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Kerr,48265,Kerr County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Kimble,48267,Kimble County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Kinney,48271,Kinney County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Lampasas,48281,Lampasas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Llano,48299,Llano County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Mason,48319,Mason County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Menard,48327,Menard County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Real,48385,Real County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,San Saba,48411,San Saba County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Schleicher,48413,Schleicher County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Sutton,48435,Sutton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Travis,48453,Travis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,14626,"Pedernales Electric Coop, Inc",,TX,Williamson,48491,Williamson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Brewster,48043,Brewster County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Crockett,48105,Crockett County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Culberson,48109,Culberson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Dimmit,48127,Dimmit County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Edwards,48137,Edwards County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,El Paso,48141,El Paso County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Hudspeth,48229,Hudspeth County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Jeff Davis,48243,Jeff Davis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Kinney,48271,Kinney County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Maverick,48323,Maverick County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Pecos,48371,Pecos County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Presidio,48377,Presidio County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Reeves,48389,Reeves County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Terrell,48443,Terrell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Uvalde,48463,Uvalde County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Val Verde,48465,Val Verde County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Webb,48479,Webb County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16057,"Rio Grande Electric Coop, Inc",,TX,Zavala,48507,Zavala County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16063,"Rita Blanca Electric Coop, Inc",,TX,Dallam,48111,Dallam County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16063,"Rita Blanca Electric Coop, Inc",,TX,Hansford,48195,Hansford County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16063,"Rita Blanca Electric Coop, Inc",,TX,Hartley,48205,Hartley County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16063,"Rita Blanca Electric Coop, Inc",,TX,Hutchinson,48233,Hutchinson County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16063,"Rita Blanca Electric Coop, Inc",,TX,Moore,48341,Moore County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16063,"Rita Blanca Electric Coop, Inc",,TX,Oldham,48359,Oldham County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16063,"Rita Blanca Electric Coop, Inc",,TX,Potter,48375,Potter County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16063,"Rita Blanca Electric Coop, Inc",,TX,Sherman,48421,Sherman County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,Brazos,48041,Brazos County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,Falls,48145,Falls County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,Freestone,48161,Freestone County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,Hill,48217,Hill County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,Leon,48289,Leon County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,Limestone,48293,Limestone County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,Madison,48313,Madison County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,McLennan,48309,McLennan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16146,"Navasota Valley Elec Coop, Inc",,TX,Robertson,48395,Robertson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16175,City of Robstown - (TX),Y,TX,Nueces,48355,Nueces County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16461,"Rusk County Electric Coop, Inc",,TX,Gregg,48183,Gregg County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16461,"Rusk County Electric Coop, Inc",,TX,Nacogdoches,48347,Nacogdoches County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16461,"Rusk County Electric Coop, Inc",,TX,Panola,48365,Panola County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16461,"Rusk County Electric Coop, Inc",,TX,Rusk,48401,Rusk County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16461,"Rusk County Electric Coop, Inc",,TX,Shelby,48419,Shelby County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16604,City of San Antonio - (TX),,TX,Atascosa,48013,Atascosa County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16604,City of San Antonio - (TX),,TX,Bandera,48019,Bandera County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16604,City of San Antonio - (TX),,TX,Bexar,48029,Bexar County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16604,City of San Antonio - (TX),,TX,Comal,48091,Comal County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16604,City of San Antonio - (TX),,TX,Guadalupe,48187,Guadalupe County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16604,City of San Antonio - (TX),,TX,Kendall,48259,Kendall County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16604,City of San Antonio - (TX),,TX,Medina,48325,Medina County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16604,City of San Antonio - (TX),,TX,Wilson,48493,Wilson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16605,City of San Augustine - (TX),Y,TX,San Augustine,48405,San Augustine County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Angelina,48005,Angelina County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Hardin,48199,Hardin County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Jasper,48241,Jasper County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Liberty,48291,Liberty County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Montgomery,48339,Montgomery County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Polk,48373,Polk County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,San Jacinto,48407,San Jacinto County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Trinity,48455,Trinity County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Tyler,48457,Tyler County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16613,Sam Houston Electric Coop Inc,,TX,Walker,48471,Walker County,False,True,Other,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,Aransas,48007,Aransas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,Bee,48025,Bee County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,Goliad,48175,Goliad County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,Jim Wells,48249,Jim Wells County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,Live Oak,48297,Live Oak County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,McMullen,48311,McMullen County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,Nueces,48355,Nueces County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,Refugio,48391,Refugio County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16627,San Patricio Electric Coop Inc,,TX,San Patricio,48409,San Patricio County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16638,"San Bernard Electric Coop, Inc",,TX,Austin,48015,Austin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16638,"San Bernard Electric Coop, Inc",,TX,Colorado,48089,Colorado County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16638,"San Bernard Electric Coop, Inc",,TX,Fayette,48149,Fayette County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16638,"San Bernard Electric Coop, Inc",,TX,Grimes,48185,Grimes County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16638,"San Bernard Electric Coop, Inc",,TX,Harris,48201,Harris County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16638,"San Bernard Electric Coop, Inc",,TX,Lavaca,48285,Lavaca County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16638,"San Bernard Electric Coop, Inc",,TX,Montgomery,48339,Montgomery County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16638,"San Bernard Electric Coop, Inc",,TX,Waller,48473,Waller County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16647,City of Sanger - (TX),Y,TX,Denton,48121,Denton County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16765,City of Schulenburg - (TX),Y,TX,Fayette,48149,Fayette County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16765,City of Schulenburg - (TX),Y,TX,Lavaca,48285,Lavaca County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16900,City of Seguin - (TX),,TX,Guadalupe,48187,Guadalupe County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,16961,City of Seymour - (TX),Y,TX,Baylor,48023,Baylor County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17101,City of Shiner - (TX),Y,TX,Lavaca,48285,Lavaca County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17453,City of Smithville - (TX),Y,TX,Bastrop,48021,Bastrop County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Childress,48075,Childress County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Cottle,48101,Cottle County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Crosby,48107,Crosby County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Dickens,48125,Dickens County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Floyd,48153,Floyd County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Foard,48155,Foard County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Garza,48169,Garza County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Hale,48189,Hale County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Hall,48191,Hall County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Hardeman,48197,Hardeman County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Hockley,48219,Hockley County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Kent,48263,Kent County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,King,48269,King County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Lamb,48279,Lamb County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Lubbock,48303,Lubbock County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Lynn,48305,Lynn County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Motley,48345,Motley County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17561,South Plains Electric Coop Inc,,TX,Stonewall,48433,Stonewall County,True,True,ERCOT|SPP,ERCO|SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17671,Southwest Arkansas E C C,,TX,Bowie,48037,Bowie County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17671,Southwest Arkansas E C C,,TX,Cass,48067,Cass County,False,True,,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17681,Southwest Rural Elec Assn Inc,Y,TX,Archer,48009,Archer County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17681,Southwest Rural Elec Assn Inc,Y,TX,Baylor,48023,Baylor County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17681,Southwest Rural Elec Assn Inc,Y,TX,Foard,48155,Foard County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17681,Southwest Rural Elec Assn Inc,Y,TX,Hardeman,48197,Hardeman County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17681,Southwest Rural Elec Assn Inc,Y,TX,Wichita,48485,Wichita County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17681,Southwest Rural Elec Assn Inc,Y,TX,Wilbarger,48487,Wilbarger County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Concho,48095,Concho County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Crockett,48105,Crockett County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Edwards,48137,Edwards County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Irion,48235,Irion County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Menard,48327,Menard County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Pecos,48371,Pecos County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Reagan,48383,Reagan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Schleicher,48413,Schleicher County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Sutton,48435,Sutton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Tom Green,48451,Tom Green County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Upton,48461,Upton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17693,"Southwest Texas Elec Coop, Inc",,TX,Val Verde,48465,Val Verde County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Bowie,48037,Bowie County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Camp,48063,Camp County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Cass,48067,Cass County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Childress,48075,Childress County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Collingsworth,48087,Collingsworth County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Donley,48129,Donley County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Franklin,48159,Franklin County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Gray,48179,Gray County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Gregg,48183,Gregg County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Hall,48191,Hall County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Harrison,48203,Harrison County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Hopkins,48223,Hopkins County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Marion,48315,Marion County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Morris,48343,Morris County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Panola,48365,Panola County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Rains,48379,Rains County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Red River,48387,Red River County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Rusk,48401,Rusk County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Shelby,48419,Shelby County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Smith,48423,Smith County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Titus,48449,Titus County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Upshur,48459,Upshur County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Van Zandt,48467,Van Zandt County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Wheeler,48483,Wheeler County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17698,Southwestern Electric Power Co,,TX,Wood,48499,Wood County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17715,Southwestern Electric Coop Inc - (NM),,TX,Dallam,48111,Dallam County,False,True,,PNM,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17715,Southwestern Electric Coop Inc - (NM),,TX,Hartley,48205,Hartley County,False,True,,PNM,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Andrews,48003,Andrews County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Armstrong,48011,Armstrong County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Bailey,48017,Bailey County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Borden,48033,Borden County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Briscoe,48045,Briscoe County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Carson,48065,Carson County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Castro,48069,Castro County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Cochran,48079,Cochran County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Cottle,48101,Cottle County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Crosby,48107,Crosby County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Dallam,48111,Dallam County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Dawson,48115,Dawson County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Deaf Smith,48117,Deaf Smith County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Donley,48129,Donley County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Ector,48135,Ector County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Floyd,48153,Floyd County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Foard,48155,Foard County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Gaines,48165,Gaines County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Garza,48169,Garza County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Gray,48179,Gray County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Hale,48189,Hale County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Hansford,48195,Hansford County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Hartley,48205,Hartley County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Hemphill,48211,Hemphill County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Hockley,48219,Hockley County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Hutchinson,48233,Hutchinson County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Lamb,48279,Lamb County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Lipscomb,48295,Lipscomb County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Lubbock,48303,Lubbock County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Lynn,48305,Lynn County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Midland,48329,Midland County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Moore,48341,Moore County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Motley,48345,Motley County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Ochiltree,48357,Ochiltree County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Oldham,48359,Oldham County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Parmer,48369,Parmer County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Potter,48375,Potter County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Randall,48381,Randall County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Roberts,48393,Roberts County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Sherman,48421,Sherman County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Swisher,48437,Swisher County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Terry,48445,Terry County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Wheeler,48483,Wheeler County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Wilbarger,48487,Wilbarger County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,17718,Southwestern Public Service Co,,TX,Yoakum,48501,Yoakum County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18199,"Swisher Electric Coop, Inc",Y,TX,Armstrong,48011,Armstrong County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18199,"Swisher Electric Coop, Inc",Y,TX,Briscoe,48045,Briscoe County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18199,"Swisher Electric Coop, Inc",Y,TX,Castro,48069,Castro County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18199,"Swisher Electric Coop, Inc",Y,TX,Hale,48189,Hale County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18199,"Swisher Electric Coop, Inc",Y,TX,Randall,48381,Randall County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18199,"Swisher Electric Coop, Inc",Y,TX,Swisher,48437,Swisher County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18933,City of Timpson - (TX),Y,TX,Shelby,48419,Shelby County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18976,Trinity Valley Elec Coop Inc,,TX,Anderson,48001,Anderson County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18976,Trinity Valley Elec Coop Inc,,TX,Dallas,48113,Dallas County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18976,Trinity Valley Elec Coop Inc,,TX,Henderson,48213,Henderson County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18976,Trinity Valley Elec Coop Inc,,TX,Hunt,48231,Hunt County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18976,Trinity Valley Elec Coop Inc,,TX,Kaufman,48257,Kaufman County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,18976,Trinity Valley Elec Coop Inc,,TX,Van Zandt,48467,Van Zandt County,True,True,ERCOT|SPP,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Archer,48009,Archer County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Baylor,48023,Baylor County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Denton,48121,Denton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Foard,48155,Foard County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Haskell,48207,Haskell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Hood,48221,Hood County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Jack,48237,Jack County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,King,48269,King County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Knox,48275,Knox County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Palo Pinto,48363,Palo Pinto County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Parker,48367,Parker County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Stonewall,48433,Stonewall County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Tarrant,48439,Tarrant County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Throckmorton,48447,Throckmorton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Wilbarger,48487,Wilbarger County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19159,"Tri-County Electric Coop, Inc (TX)",,TX,Wise,48497,Wise County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19160,"Tri-County Electric Coop, Inc (OK)",,TX,Dallam,48111,Dallam County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19160,"Tri-County Electric Coop, Inc (OK)",,TX,Hansford,48195,Hansford County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19160,"Tri-County Electric Coop, Inc (OK)",,TX,Sherman,48421,Sherman County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19264,City of Tulia,Y,TX,Swisher,48437,Swisher County,False,True,,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Bosque,48035,Bosque County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Comanche,48093,Comanche County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Coryell,48099,Coryell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Eastland,48133,Eastland County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Ellis,48139,Ellis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Erath,48143,Erath County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Hamilton,48193,Hamilton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Hood,48221,Hood County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Johnson,48251,Johnson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Palo Pinto,48363,Palo Pinto County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Somervell,48425,Somervell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Stephens,48429,Stephens County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Tarrant,48439,Tarrant County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19490,United Electric Coop Service Inc - (TX),,TX,Young,48503,Young County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Camp,48063,Camp County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Cass,48067,Cass County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Gregg,48183,Gregg County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Harrison,48203,Harrison County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Marion,48315,Marion County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Morris,48343,Morris County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Rusk,48401,Rusk County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Smith,48423,Smith County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Upshur,48459,Upshur County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19579,Upshur Rural Elec Coop Corp,,TX,Wood,48499,Wood County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19806,"Victoria Electric Coop, Inc",,TX,Calhoun,48057,Calhoun County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19806,"Victoria Electric Coop, Inc",,TX,DeWitt,48123,DeWitt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19806,"Victoria Electric Coop, Inc",,TX,Goliad,48175,Goliad County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19806,"Victoria Electric Coop, Inc",,TX,Jackson,48239,Jackson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19806,"Victoria Electric Coop, Inc",,TX,Refugio,48391,Refugio County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19806,"Victoria Electric Coop, Inc",,TX,Victoria,48469,Victoria County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,19952,City of Waelder - (TX),Y,TX,Gonzales,48177,Gonzales County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20230,Weatherford Mun Utility System,,TX,Parker,48367,Parker County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20331,City of Weimar - (TX),Y,TX,Colorado,48089,Colorado County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Archer,48009,Archer County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Baylor,48023,Baylor County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Brewster,48043,Brewster County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Briscoe,48045,Briscoe County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Brown,48049,Brown County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Callahan,48059,Callahan County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Childress,48075,Childress County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Coke,48081,Coke County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Coleman,48083,Coleman County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Concho,48095,Concho County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Cottle,48101,Cottle County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Crane,48103,Crane County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Crockett,48105,Crockett County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Dickens,48125,Dickens County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Eastland,48133,Eastland County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Edwards,48137,Edwards County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Fisher,48151,Fisher County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Foard,48155,Foard County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Gillespie,48171,Gillespie County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Hall,48191,Hall County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Hardeman,48197,Hardeman County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Haskell,48207,Haskell County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Irion,48235,Irion County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Jeff Davis,48243,Jeff Davis County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Jones,48253,Jones County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Kent,48263,Kent County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Kimble,48267,Kimble County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,King,48269,King County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Knox,48275,Knox County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Mason,48319,Mason County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,McCulloch,48307,McCulloch County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Menard,48327,Menard County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Motley,48345,Motley County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Nolan,48353,Nolan County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Pecos,48371,Pecos County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Presidio,48377,Presidio County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Reagan,48383,Reagan County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Reeves,48389,Reeves County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Runnels,48399,Runnels County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Schleicher,48413,Schleicher County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Shackelford,48417,Shackelford County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Stephens,48429,Stephens County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Sterling,48431,Sterling County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Stonewall,48433,Stonewall County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Sutton,48435,Sutton County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Taylor,48441,Taylor County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Throckmorton,48447,Throckmorton County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Tom Green,48451,Tom Green County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Upton,48461,Upton County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Wichita,48485,Wichita County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20404,AEP Texas North Company,,TX,Wilbarger,48487,Wilbarger County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20472,"Wharton County Elec Coop, Inc",,TX,Colorado,48089,Colorado County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20472,"Wharton County Elec Coop, Inc",,TX,Jackson,48239,Jackson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20472,"Wharton County Elec Coop, Inc",,TX,Matagorda,48321,Matagorda County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20472,"Wharton County Elec Coop, Inc",,TX,Wharton,48481,Wharton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20588,City of Whitesboro - (TX),Y,TX,Grayson,48181,Grayson County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Camp,48063,Camp County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Franklin,48159,Franklin County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Hopkins,48223,Hopkins County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Rains,48379,Rains County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Smith,48423,Smith County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Titus,48449,Titus County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Upshur,48459,Upshur County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Van Zandt,48467,Van Zandt County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20927,"Wood County Electric Coop, Inc",,TX,Wood,48499,Wood County,False,True,SPP,SWPP,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20948,Wise Electric Coop Inc,,TX,Clay,48077,Clay County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20948,Wise Electric Coop Inc,,TX,Cooke,48097,Cooke County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20948,Wise Electric Coop Inc,,TX,Denton,48121,Denton County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20948,Wise Electric Coop Inc,,TX,Jack,48237,Jack County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20948,Wise Electric Coop Inc,,TX,Montague,48337,Montague County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20948,Wise Electric Coop Inc,,TX,Parker,48367,Parker County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,20948,Wise Electric Coop Inc,,TX,Wise,48497,Wise County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,21108,City of Yoakum - (TX),Y,TX,DeWitt,48123,DeWitt County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,21108,City of Yoakum - (TX),Y,TX,Lavaca,48285,Lavaca County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Callahan,48059,Callahan County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Coke,48081,Coke County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Coleman,48083,Coleman County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Eastland,48133,Eastland County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Fisher,48151,Fisher County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Jones,48253,Jones County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Mitchell,48335,Mitchell County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Nolan,48353,Nolan County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Runnels,48399,Runnels County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Shackelford,48417,Shackelford County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,27369,Taylor Electric Coop Inc - (TX),,TX,Taylor,48441,Taylor County,True,False,Other,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,28604,Kerrville Public Utility Board,,TX,Kerr,48265,Kerr County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,28978,City of San Marcos - (TX),,TX,Hays,48209,Hays County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,28981,City of San Saba - (TX),Y,TX,San Saba,48411,San Saba County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Archer,48009,Archer County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Baylor,48023,Baylor County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Bosque,48035,Bosque County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Brazoria,48039,Brazoria County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Clay,48077,Clay County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Collin,48085,Collin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Comanche,48093,Comanche County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Cooke,48097,Cooke County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Coryell,48099,Coryell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Crockett,48105,Crockett County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Dallas,48113,Dallas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Denton,48121,Denton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Eastland,48133,Eastland County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Erath,48143,Erath County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Fannin,48147,Fannin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Franklin,48159,Franklin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Galveston,48167,Galveston County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Grayson,48181,Grayson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Hamilton,48193,Hamilton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Hill,48217,Hill County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Hood,48221,Hood County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Hunt,48231,Hunt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Jack,48237,Jack County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Johnson,48251,Johnson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Lamar,48277,Lamar County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Matagorda,48321,Matagorda County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,McLennan,48309,McLennan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Montague,48337,Montague County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Palo Pinto,48363,Palo Pinto County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Pecos,48371,Pecos County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Rains,48379,Rains County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Red River,48387,Red River County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Reeves,48389,Reeves County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Robertson,48395,Robertson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Somervell,48425,Somervell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Stephens,48429,Stephens County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Terrell,48443,Terrell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Titus,48449,Titus County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Van Zandt,48467,Van Zandt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Ward,48475,Ward County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Winkler,48495,Winkler County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,40051,Texas-New Mexico Power Co,,TX,Young,48503,Young County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Anderson,48001,Anderson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Andrews,48003,Andrews County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Angelina,48005,Angelina County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Archer,48009,Archer County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Bastrop,48021,Bastrop County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Baylor,48023,Baylor County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Bell,48027,Bell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Borden,48033,Borden County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Bosque,48035,Bosque County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Brown,48049,Brown County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Burnet,48053,Burnet County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Cherokee,48073,Cherokee County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Clay,48077,Clay County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Coke,48081,Coke County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Coleman,48083,Coleman County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Collin,48085,Collin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Comanche,48093,Comanche County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Concho,48095,Concho County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Cooke,48097,Cooke County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Coryell,48099,Coryell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Crane,48103,Crane County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Culberson,48109,Culberson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Dallas,48113,Dallas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Dawson,48115,Dawson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Delta,48119,Delta County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Denton,48121,Denton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Eastland,48133,Eastland County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Ector,48135,Ector County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Ellis,48139,Ellis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Erath,48143,Erath County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Falls,48145,Falls County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Fannin,48147,Fannin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Fisher,48151,Fisher County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Freestone,48161,Freestone County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Gaines,48165,Gaines County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Glasscock,48173,Glasscock County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Grayson,48181,Grayson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Henderson,48213,Henderson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Hidalgo,48215,Hidalgo County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Hill,48217,Hill County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Hood,48221,Hood County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Hopkins,48223,Hopkins County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Houston,48225,Houston County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Howard,48227,Howard County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Hunt,48231,Hunt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Irion,48235,Irion County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Jack,48237,Jack County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Johnson,48251,Johnson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Kaufman,48257,Kaufman County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Kent,48263,Kent County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Lamar,48277,Lamar County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Lampasas,48281,Lampasas County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Leon,48289,Leon County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Limestone,48293,Limestone County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Loving,48301,Loving County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Lynn,48305,Lynn County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Martin,48317,Martin County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Mason,48319,Mason County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,McCulloch,48307,McCulloch County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,McLennan,48309,McLennan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Menard,48327,Menard County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Midland,48329,Midland County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Milam,48331,Milam County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Mills,48333,Mills County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Mitchell,48335,Mitchell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Montague,48337,Montague County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Nacogdoches,48347,Nacogdoches County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Navarro,48349,Navarro County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Nolan,48353,Nolan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Palo Pinto,48363,Palo Pinto County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Parker,48367,Parker County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Pecos,48371,Pecos County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Reagan,48383,Reagan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Red River,48387,Red River County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Reeves,48389,Reeves County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Rockwall,48397,Rockwall County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Rusk,48401,Rusk County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,San Saba,48411,San Saba County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Scurry,48415,Scurry County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Shackelford,48417,Shackelford County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Smith,48423,Smith County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Somervell,48425,Somervell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Stephens,48429,Stephens County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Sterling,48431,Sterling County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Tarrant,48439,Tarrant County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Terry,48445,Terry County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Tom Green,48451,Tom Green County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Travis,48453,Travis County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Trinity,48455,Trinity County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Upton,48461,Upton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Van Zandt,48467,Van Zandt County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Ward,48475,Ward County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Wichita,48485,Wichita County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Wilbarger,48487,Wilbarger County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Williamson,48491,Williamson County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Winkler,48495,Winkler County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Wise,48497,Wise County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Wood,48499,Wood County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,44372,Oncor Electric Delivery Company LLC,,TX,Young,48503,Young County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Brazos,48041,Brazos County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Burleson,48051,Burleson County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Chambers,48071,Chambers County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Falls,48145,Falls County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Galveston,48167,Galveston County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Grimes,48185,Grimes County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Hardin,48199,Hardin County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Harris,48201,Harris County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Houston,48225,Houston County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Jasper,48241,Jasper County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Jefferson,48245,Jefferson County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Leon,48289,Leon County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Liberty,48291,Liberty County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Limestone,48293,Limestone County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Madison,48313,Madison County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Milam,48331,Milam County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Montgomery,48339,Montgomery County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Newton,48351,Newton County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Orange,48361,Orange County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Polk,48373,Polk County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Robertson,48395,Robertson County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,San Jacinto,48407,San Jacinto County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Trinity,48455,Trinity County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Tyler,48457,Tyler County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Walker,48471,Walker County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Waller,48473,Waller County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55937,Entergy Texas Inc.,,TX,Washington,48477,Washington County,False,True,MISO,MISO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55982,Heart of Texas Electric Coop,,TX,Bell,48027,Bell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55982,Heart of Texas Electric Coop,,TX,Bosque,48035,Bosque County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55982,Heart of Texas Electric Coop,,TX,Coryell,48099,Coryell County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55982,Heart of Texas Electric Coop,,TX,Falls,48145,Falls County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55982,Heart of Texas Electric Coop,,TX,Hamilton,48193,Hamilton County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55982,Heart of Texas Electric Coop,,TX,McLennan,48309,McLennan County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,55982,Heart of Texas Electric Coop,,TX,Milam,48331,Milam County,True,False,ERCOT,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+2025,58113,"Texas A&M, Utilities & Energy Services",Y,TX,Brazos,48041,Brazos County,True,False,,ERCO,False,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
