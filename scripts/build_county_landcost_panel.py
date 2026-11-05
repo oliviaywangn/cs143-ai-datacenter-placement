@@ -42,7 +42,7 @@ STATE_ALPHA = "TX"
 STATE_FIPS = "48"
 SHORT_DESC = "AG LAND, INCL BUILDINGS - ASSET VALUE, MEASURED IN $ / ACRE"
 CENSUS_YEARS = [2002, 2007, 2012, 2017, 2022]
-DATASETS_PAGE = "https://www.nass.usda.gov/datasets/"
+DATASETS_PAGE = "https://www.nass.usda.gov/datasets"
 BULK_BASE = "https://www.nass.usda.gov/sites/default/files/datasets/"
 QS_API_URL = "https://quickstats.nass.usda.gov/api/api_GET/"
 UA = {"User-Agent": "cs143-datacenter-siting/1.0 (python urllib)"}
@@ -132,7 +132,8 @@ def cached(path: Path, fn):
     if path.exists():
         return json.loads(path.read_text())
     rows = fn()
-    path.write_text(json.dumps(rows))
+    if rows:  # never cache an empty result (e.g. after a 404), so a rerun retries
+        path.write_text(json.dumps(rows))
     return rows
 
 
