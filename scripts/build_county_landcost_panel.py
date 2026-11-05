@@ -34,6 +34,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -168,7 +169,11 @@ def load_state_annual(cache: Path) -> dict[int, float]:
     def get():
         if os.environ.get("NASS_API_KEY"):
             return api_rows(source_desc="SURVEY", agg_level_desc="STATE")
-        return stream_bulk(find_economics_file(), is_state_survey)
+        try:
+            return stream_bulk(find_economics_file(), is_state_survey)
+        except urllib.error.HTTPError as e:
+            sys.exit(f"Statewide land values: NASS bulk file returned HTTP {e.code}. "
+                     "Set NASS_API_KEY (free at https://quickstats.nass.usda.gov/api) and rerun.")
     rows = cached(cache / "qs_economics_tx_state_landvalue.json", get)
     out = {}
     for r in rows:
