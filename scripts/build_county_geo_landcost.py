@@ -43,7 +43,7 @@ GAZ_URL = (
     "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/"
     "{y}_Gazetteer/{y}_Gaz_counties_national.zip"
 )
-QS_BULK_URL = "https://www.nass.usda.gov/datasets/qs.census{y}.txt.gz"
+QS_BULK_URL = "https://www.nass.usda.gov/sites/default/files/datasets/qs.census{y}.txt.gz"
 QS_API_URL = "https://quickstats.nass.usda.gov/api/api_GET/"
 
 # Quick Stats special values. (D) = withheld to avoid disclosing individual
