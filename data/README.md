@@ -71,3 +71,43 @@ when you need only measured values.
 Sources: USDA NASS Quick Stats, item
 `AG LAND, INCL BUILDINGS - ASSET VALUE, MEASURED IN $ / ACRE`
 (CENSUS at county level; SURVEY, annual, at state level).
+
+## `water_by_county.csv`
+
+One row per Texas county (254 rows). Built by `scripts/water_by_county.ipynb`
+(put the three source files below next to the notebook; it downloads the Census
+reference files itself into `census_ref/`).
+
+| column | meaning |
+|---|---|
+| `county_fips`, `county_name` | keys |
+| `planning_region` | TWDB regional water planning area (A–P) |
+| `short_mfg_2030`, `short_mfg_2050` | projected **manufacturing** water shortage, % of demand (NaN for the 72 counties with no manufacturing user group) |
+| `short_med_2030`, `short_med_2050` | median projected shortage % across all water user groups in the county |
+| `unmet_flag` | True if any user group's shortage is not fully met by the State Water Plan's strategies (140 counties) |
+| `price_per_kgal` | commercial water price, $ per 1,000 gal (= 50,000-gal monthly bill ÷ 50) |
+| `price_year` | `2026`, `2024`, `mixed` (cities from both surveys), or `imputed` |
+| `price_imputed` | True if no surveyed city in the county; filled with its planning region's median (statewide median for region P) |
+| `n_price_cities` | number of surveyed cities behind the county price |
+
+How values are made:
+- **Shortage:** water user groups serving several counties are copied to each
+  county (the plan gives only percentages, no volumes).
+- **Price:** median of the county's surveyed cities; 2026 bills preferred over
+  2024. Cities are mapped to counties with the Census 2020 place file; cities
+  spanning several counties go to the county containing their Gazetteer
+  internal point.
+- 101 of 254 county prices are imputed. Observed range $0.72–$32.26/kgal,
+  median $6.37.
+
+Caveats: region E (Far West Texas, incl. El Paso) prices are imputed from a
+single city (Dell City, ~$32/kgal). These are retail bills, so use them to
+compare counties; a 100 MW site would negotiate a bulk rate.
+
+Sources:
+- Texas Water Development Board, 2027 State Water Plan, WUG needs as a share of
+  demand (`2027SWP_WUGNeedShareDemand.xlsx`)
+- Texas Municipal League, 2026 Water & Wastewater Survey and 2024 water survey
+  details (commercial 50,000-gal bill)
+- U.S. Census Bureau: 2020 county and place FIPS code files, 2024 Gazetteer
+  places, 2023 cartographic boundary counties
