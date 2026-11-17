@@ -111,3 +111,36 @@ Sources:
   details (commercial 50,000-gal bill)
 - U.S. Census Bureau: 2020 county and place FIPS code files, 2024 Gazetteer
   places, 2023 cartographic boundary counties
+
+## `tax_abatement_by_county.csv`
+
+One row per Texas county (254 rows). Built by `scripts/tax_abatement_by_county.ipynb`
+from the Texas Comptroller's **Chapter 312 tax abatement registry**
+(`ch312-abatement.csv`, https://comptroller.texas.gov/economy/development/search-tools/ch312/;
+put it next to the notebook). Under Tax Code Ch. 312 a city or county can exempt
+part of a property's value from its property tax for up to 10 years.
+
+| column | meaning |
+|---|---|
+| `county_fips`, `county_name` | keys |
+| `n_active_abatements` | active Ch. 312 agreements in the county |
+| `n_total_abatements` | active + expired + pending agreements |
+| `has_any_abatement`, `has_active_abatement` | county appears in the registry at all / has an active agreement |
+| `has_datacenter_abatement` | county has abated a data center or large crypto/HPC compute campus (active or expired) |
+| `n_active_datacenter_abatements` | of those, how many are active |
+| `datacenter_abatement_owners` | who (e.g. `Compass Datacenters`, `Lancium (Abilene campus)`); blank if none |
+
+127 counties have at least one agreement, 97 an active one, 10 a data-center /
+compute one (Bexar, Collin, Dallas, Dickens, Fort Bend, Mitchell, Navarro,
+Tarrant, Taylor, Wilbarger).
+
+How values are made: agreements are assigned to the county of the reporting
+appraisal district (Potter-Randall CAD counts in both counties); 2 cancelled
+agreements and 1 superseded duplicate are dropped. Data-center / compute
+agreements were identified by hand (list in the notebook); Amazon
+logistics sites are not counted.
+
+Caveat: the registry has no abatement %, term, or dollar value, so this is a
+signal of a county's willingness and precedent, not a $ cost. School-district
+incentives (Ch. 313 / Ch. 403 JETI) and the statewide data-center sales-tax
+exemption are not included.
