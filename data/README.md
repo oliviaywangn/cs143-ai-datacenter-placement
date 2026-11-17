@@ -144,3 +144,32 @@ Caveat: the registry has no abatement %, term, or dollar value, so this is a
 signal of a county's willingness and precedent, not a $ cost. School-district
 incentives (Ch. 313 / Ch. 403 JETI) and the statewide data-center sales-tax
 exemption are not included.
+
+## `ercot_gen_queue_by_county.csv`
+
+One row per Texas county (254 rows). Built by `scripts/ercot_gen_queue_by_county.ipynb`
+from ERCOT's **Generator Interconnection Status (GIS) Report**, October 2026
+(`ERCOTGIS.xlsx`, sheet *Project Details - Large Gen*; monthly at
+https://www.ercot.com/gridinfo/resource; put it next to the notebook). It lists
+power plants (≥10 MW) waiting to connect to the ERCOT grid.
+
+| column | meaning |
+|---|---|
+| `county_fips`, `county_name` | keys |
+| `cdr_zone` | ERCOT CDR reporting zone (WEST, NORTH, SOUTH, COASTAL, HOUSTON, PANHANDLE); blank for the 61 counties with no listed project |
+| `gen_queue_n_projects`, `gen_queue_mw` | projects still waiting (not yet energized) and their total MW |
+| `gen_queue_n_ia_signed`, `gen_queue_mw_ia_signed` | the firmer subset with a signed interconnection agreement |
+| `gen_queue_mw_solar` / `_wind` / `_battery` / `_gas` / `_other` | queued MW by fuel |
+| `gen_energized_mw` | MW energized but not yet in commercial operation |
+| `gen_queue_median_yrs_waiting` | median years since the county's queued projects entered the queue |
+| `gen_queue_median_yrs_request_to_cod` | median years from queue entry to the developer's projected online date |
+| `report_month` | `2026-10` |
+
+425 GW is queued in 192 counties (117 GW with a signed agreement); the largest
+are Pecos (21 GW), Brazoria, Wilbarger, Cameron and Reeves. Statewide, queued
+projects have waited a median 2.6 years.
+
+Caveats: this is the queue for **generators** (supply), not for loads, so it
+does not say how long a data center would wait to connect. Many queued projects
+are never built. `cdr_zone` is close to, but not the same as, the settlement
+load zones used for ERCOT prices.
