@@ -1,0 +1,7 @@
+deliverable,status,limitation
+"Input audit, cost pipeline, cost scenarios, joint robust selection",complete,partial costs/proxies; see audit
+Statewide water-inclusive ranking,complete,254 comparable rows; expense basis mixed_source_year_water_bill_proxy; water not uniformly harmonized dollars
+Uniform 2025-dollar water-inclusive statewide ranking,reduced-scope due to missing evidence,"64 known-year county prices can be harmonized; 2026 incomplete, mixed/imputed years unresolved"
+County choropleth,complete,official Census polygons; fallback points do not satisfy choropleth
+"Preference scenarios, simulations, Pareto, constraints, descriptive comparisons",complete,"illustrative preferences, not accuracy/causal inference"
+Report and local dashboard,complete,test/interaction results recorded in verification handoff

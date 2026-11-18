@@ -1,0 +1,7730 @@
+{
+  "201ae211fd3c": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "3be2ae2d0824": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "e553f6f02125": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "977ad74b9598": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "85ddba09437e": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "b06ed7b09cc5": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "ce32d5902ad7": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "756aff5b89bd": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "9c660fda82e3": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "9f7fa9af4d2a": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "60ce0c1ca327": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.1,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "e11abcc5e214": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 10,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "9e14f5260bb0": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 30,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "ce034cc63e2e": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 0.75,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "ff1d9b19cda7": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "lease",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "adf463cf3f0d": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": true,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "fea92ea0e12e": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "harmonized",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "f4ea2544e8a5": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": false,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "ce558b34d87e": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "reported",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "1bece9c4bfd2": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "only",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "8fcb6696fb92": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "7ed85521be69": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "90895c882101": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "6f59ce81ae0e": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "764d4523ba25": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "df0e1ae5ee7e": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "580193411a6a": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "e753fbb10b1a": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "de8cfbe1feb9": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "e83db45b6d42": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "78619444c904": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "3b5fcd4ad3ba": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "e5d3471917fa": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "9e8e73ef1357": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "81df62ea1a02": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "ee2b286cf46c": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "4e72ff6b870f": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "0450ea228a83": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "c9ecda718db1": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "61778134c288": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "a9e9328edfaf": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "a930a1357b21": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "5ef255b7ec32": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "67dd590ffcd9": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "edb8ade379be": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "dcd59f167490": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "cf95f4337573": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "d317d2e089d6": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "397cb7626b8d": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "450a0829333e": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "adb0db39daa2": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "08869598a8fa": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "5957ba8886b1": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "918efc21b933": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "d7fd5891f780": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "633004929910": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "00a38825bdcd": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "f40251ed79c5": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "40822f3cd615": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "60378c7920c9": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "c0d42b86e87d": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "5ae06022666c": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "b9463ac1b056": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "3a10eb0ff45f": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "0d28dfe94ee7": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "2fb291bfc92f": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 0.5,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "0bf624e1d063": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "596ebdc0293b": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "8bca894004b7": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "bec596955a71": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "8b945c61ffd3": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "20fef7fbef7a": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "56ab8d1df037": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "97d200bdf3c4": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "927fb5a1f200": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.15,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "90c9b4007538": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "e780a31c1329": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "03b61b87251b": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "0e61735ecd5e": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "b5e97e5e0b95": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "32625093c19a": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "8364e861434f": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "f632284a783a": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.3,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "775ae6fe19c8": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "f4a4970531c5": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "64e455519eb6": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.36,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "69081cec78c3": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "94524072d208": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "21e86d52e893": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 0.5,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "6d213fea49f5": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 80,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "955ec1a8b666": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 200,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  },
+  "b683699d3fc2": {
+    "year": 2025,
+    "dollar_year": 2025,
+    "it_mw": 100,
+    "utilization": 1.0,
+    "pue": 1.4,
+    "wue": 1.8,
+    "wue_definition": "illustrative delivered-site-water liters per kWh IT; billing-volume compatibility unverified",
+    "price_lambda": 1,
+    "acres": 400,
+    "rate": 0.05,
+    "horizon": 20,
+    "land_mode": "purchase",
+    "water_mode": "source_year_proxy",
+    "include_water": true,
+    "exclude_fallback": false,
+    "observed_water_only": false,
+    "exclude_single_utility": false,
+    "ercot_view": "all",
+    "hazard_set": "four",
+    "hazard_missing_penalty": 0.5,
+    "hazard_weights": null,
+    "humidity_share": 0.0,
+    "proximity": "benefit",
+    "normalization": "minmax",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "simulations": 10000,
+    "seed": 143,
+    "tie_tolerance": 1e-08,
+    "output": "outputs/2025",
+    "reference": "data/reference",
+    "sources": {
+      "electricity": "data/county_electricity_summary.csv",
+      "land": "data/county_landcost_panel_tx_2002_2025.csv",
+      "rent": "data/county_cash_rent_tx_2025.csv",
+      "weather": "data/texas_county_weather_2025.csv",
+      "loads": "data/large_loads_by_county.csv",
+      "water": "data/water_by_county.csv",
+      "tax": "data/tax_abatement_by_county.csv",
+      "queue": "data/ercot_gen_queue_by_county.csv"
+    },
+    "envelope": {
+      "price_lambda": [
+        0,
+        0.5,
+        1
+      ],
+      "pue": [
+        1.15,
+        1.3,
+        1.4
+      ],
+      "wue": [
+        0.36,
+        0.5,
+        1.8
+      ],
+      "acres": [
+        80,
+        200,
+        400
+      ],
+      "rate": [
+        0,
+        0.05,
+        0.1
+      ],
+      "horizon": [
+        10,
+        20,
+        30
+      ],
+      "utilization": [
+        0.75,
+        1
+      ]
+    }
+  }
+}

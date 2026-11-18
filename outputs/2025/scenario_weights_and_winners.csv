@@ -1,0 +1,16 @@
+Scenario,Cost (%),Hazard (%),Climate (%),Water shortage (%),Proximity (%),Best county,Annual cost ($/year)
+cost_only,100.0,0.0,0.0,0.0,0.0,Carson County,57612609.37110275
+equal_nonproximity,25.0,25.0,25.0,25.0,0.0,Parmer County,78978474.56797755
+cost_priority,60.0,15.0,10.0,15.0,0.0,Sherman County,59809669.34927647
+hazard_priority,20.0,55.00000000000001,10.0,15.0,0.0,Hudspeth County,87194331.42136042
+climate_priority,20.0,15.0,50.0,15.0,0.0,Galveston County,66448261.41513635
+water_priority,20.0,15.0,10.0,55.00000000000001,0.0,Sherman County,59809669.34927647
+proximity_emphasis,30.0,15.0,10.0,15.0,30.0,Angelina County,98604939.94418007
+proximity_avoidance,30.0,15.0,10.0,15.0,30.0,Cameron County,100249069.88396402
+humidity_0.25,25.0,25.0,25.0,25.0,0.0,Hudspeth County,87194331.42136042
+humidity_0.5,25.0,25.0,25.0,25.0,0.0,Hudspeth County,87194331.42136042
+expanded_hazards_missing_0,25.0,25.0,25.0,25.0,0.0,Parmer County,78978474.56797755
+expanded_hazards_missing_0.5,25.0,25.0,25.0,25.0,0.0,Parmer County,78978474.56797755
+expanded_hazards_missing_1,25.0,25.0,25.0,25.0,0.0,Newton County,84090963.31437552
+percentile,25.0,25.0,25.0,25.0,0.0,Moore County,63627833.72166732
+without_water_shortage,33.33333333333333,33.33333333333333,33.33333333333333,0.0,0.0,Parmer County,78978474.56797755

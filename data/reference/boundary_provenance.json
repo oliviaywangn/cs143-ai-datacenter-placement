@@ -1,0 +1,10 @@
+{
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "output_sha256": "83dd9bcacecffe5c3c66b707eda83f102339b15c2f7836f26a416ea5976ed24f",
+  "vintage": 2025,
+  "crs": "EPSG:4326",
+  "static_projection": "EPSG:3083 Texas Centric Albers",
+  "simplification": "0.0005 degrees, preserve topology",
+  "counties": 254
+}

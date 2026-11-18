@@ -1,0 +1,10 @@
+{
+  "report_images": "loaded",
+  "interactive_polygon_traces": 254,
+  "dashboard_counties": 254,
+  "csv_download": "passed",
+  "configuration_download": "passed",
+  "scenario_row_click": "equal_nonproximity -> Parmer County; map and exported configuration updated",
+  "page_errors": [],
+  "external_requests_blocked": []
+}

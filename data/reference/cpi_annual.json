@@ -1,0 +1,8 @@
+{
+  "series": "CUUR0000SA0: CPI-U, U.S. city average, all items, annual average, 1982-84=100",
+  "source_url": "https://www.bls.gov/regions/mid-atlantic/data/ConsumerPriceIndexAnnualandSemiAnnual_Table.htm",
+  "verified_date": "2026-11-17",
+  "retrieval_method": "Verified official BLS table through browser; direct HTTP download returned 403. Values transcribed from first CPI-U annual table, U.S. city average column.",
+  "annual": {"2024": 313.689, "2025": 321.943},
+  "excluded": "2026 is incomplete as of verification; no full-year annual average inferred. Mixed/imputed county source years cannot be reconstructed."
+}
