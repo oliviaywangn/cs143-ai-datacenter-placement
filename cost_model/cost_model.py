@@ -161,3 +161,77 @@ def check_matches_notebook():
         a, b = me[col].astype(float), nb[col].astype(float)
         assert ((a - b).abs().fillna(0) < 1e-6 * (1 + b.abs().fillna(0))).all() and a.isna().equals(b.isna()), col
     return True
+
+
+# ---------------------------------------------------------------------------------------------
+# Section 2: risk-adjusted $/yr (weather damage, expected tax breaks) and the grid-wait score
+# ---------------------------------------------------------------------------------------------
+RISK_BASE = dict(
+    # Weather: expected damage = value at risk x sum over hazards of (events/yr x share of building value lost per event)
+    # (FEMA National Risk Index, Dec 2025: <HAZ>_AFREQ x <HAZ>_HLRB, historic loss ratio for buildings)
+    weather_value=3_000_000_000,
+    weather_hazards=("TRND", "ISTM", "HAIL", "SWND", "HRCN", "WNTW", "LTNG", "WFIR", "HWAV", "CWAV"),
+    include_floods=False,           # floods (IFLD, CFLD) only hit buildings in the floodplain; a data center is sited outside it
+    # Tax breaks (Ch. 312): a county can abate ITS OWN tax (not school tax) for up to 10 years.
+    # Expected saving = P(county grants one) x share abated x county tax x 10/20 years.
+    # P depends on the county's track record (tax_abatement_by_county.csv). ASSUMPTIONS, tested in robustness.
+    p_break_datacenter=0.9,         # county has already abated a data center / compute campus
+    p_break_active=0.6,             # county has an active abatement of any kind
+    p_break_past=0.4,               # county has only expired/pending abatements
+    p_break_none=0.1,               # county has never used Ch. 312
+    abatement_share=0.75,           # share of the county tax abated while the abatement runs
+    abatement_years=10, horizon_years=20,
+)
+HAZARD_NAMES = {"TRND": "tornado", "ISTM": "ice storm", "HAIL": "hail", "SWND": "strong wind", "HRCN": "hurricane",
+                "WNTW": "winter weather", "LTNG": "lightning", "WFIR": "wildfire", "HWAV": "heat wave", "CWAV": "cold wave",
+                "IFLD": "inland flood", "CFLD": "coastal flood"}
+
+
+def _nri():
+    if "nri" not in _cache:
+        _cache["nri"] = pd.read_csv(SRC / "fema_nri_texas_counties.csv", dtype={"county_fips": str}).set_index("county_fips")
+    return _cache["nri"]
+
+
+def run_risk(**overrides):
+    """run() plus weather damage, expected tax-break savings, risk-adjusted cost and grid wait."""
+    p = {**BASE, **RISK_BASE, **overrides}
+    out = run(**{k: v for k, v in overrides.items() if k in BASE})
+    df = _inputs()["df"].set_index("county_fips")
+    nri = _nri().loc[out["county_fips"]]
+
+    hazards = list(p["weather_hazards"]) + (["IFLD", "CFLD"] if p["include_floods"] else [])
+    rate = sum(nri[f"{h}_AFREQ"].fillna(0) * nri[f"{h}_HLRB"].fillna(0) for h in hazards)
+    out["weather_loss_rate"] = rate.values
+    out["weather_damage"] = (rate * p["weather_value"]).values
+    top = pd.DataFrame({h: nri[f"{h}_AFREQ"].fillna(0) * nri[f"{h}_HLRB"].fillna(0) for h in hazards})
+    out["weather_top_hazard"] = top.idxmax(axis=1).map(HAZARD_NAMES).values
+
+    t = df.loc[out["county_fips"]]
+    tier = np.select([t["tax_has_datacenter_abatement"], t["tax_has_active_abatement"], t["tax_has_any_abatement"]],
+                     ["datacenter", "active", "past"], "none")
+    pmap = {"datacenter": p["p_break_datacenter"], "active": p["p_break_active"], "past": p["p_break_past"], "none": p["p_break_none"]}
+    out["tax_break_record"] = tier
+    out["p_tax_break"] = pd.Series(tier).map(pmap).values
+    county_tax = p["taxable_value"] * t["county_tax_rate"].values / 100 * p["tax_multiplier"]
+    out["county_tax"] = county_tax
+    out["expected_tax_savings"] = out["p_tax_break"] * p["abatement_share"] * county_tax * p["abatement_years"] / p["horizon_years"]
+
+    out["risk_adjusted_cost"] = out["total_cost"] + out["weather_damage"] - out["expected_tax_savings"]
+    out["rank_risk_ercot"] = out["risk_adjusted_cost"].where(out["ercot"]).rank(method="min")
+
+    w = t["genq_gen_queue_median_yrs_waiting"]
+    out["grid_wait_missing"] = w.isna().values          # county has no queued projects
+    out["grid_wait_yrs"] = w.fillna(w.median()).values  # neutral (statewide median) where missing
+    return out
+
+
+def score(out, w_grid=0.2, cost_col="risk_adjusted_cost"):
+    """Weighted score among ranked ERCOT counties: (1 - w_grid) x cost + w_grid x grid wait, each scaled 0 (best) to 1 (worst)."""
+    s = out[out["ercot"] & out[cost_col].notna()].copy()
+    mm = lambda x: (x - x.min()) / (x.max() - x.min())
+    s["cost_scaled"] = mm(s[cost_col])
+    s["wait_scaled"] = mm(s["grid_wait_yrs"])
+    s["score"] = (1 - w_grid) * s["cost_scaled"] + w_grid * s["wait_scaled"]
+    s["rank_score"] = s["score"].rank(method="min")
+    return s.sort_values("score")
