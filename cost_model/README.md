@@ -24,6 +24,70 @@
 
 ---
 
+## The pipeline, step by step
+
+**Step 1: Combine the team's data** (`1_merge_team_data`)
+- **In:** each teammate's county file (electricity, land, weather, water, tax breaks, grid queue).
+- **Does:** lines them up by county into one big table.
+- **Out:** one row per county, all data side by side.
+
+**Step 2: Electricity bill** (`2_cost_model`)
+- **In:** the price each utility charges (EIA) and which utilities serve each county.
+- **Does:**
+  - Throws out tiny utilities with nonsense prices.
+  - Keeps only main-grid (ERCOT) utilities for main-grid counties.
+  - Takes the cheapest utility.
+  - Multiplies by the power used: 100 MW × 8,760 hours.
+- **Out:** $/yr for electricity. Counties with no real price are dropped.
+
+**Step 3: Cooling bill** (`2_cost_model`)
+- **In:**
+  - Published simulations of how much extra power and water cooling takes (LBNL, Lei & Masanet).
+  - Each county's climate zone.
+  - Water price and water shortage.
+- **Does:**
+  - Works out the wet and dry cooling cost for each county, adjusted for its climate.
+  - Picks the cheaper one.
+  - Forces dry cooling where water is short.
+- **Out:** $/yr for cooling power + water.
+
+**Step 4: Property tax** (`2_cost_model`)
+- **In:** every county, school district and special district tax rate (Texas Comptroller).
+- **Does:** adds up the rates in each county and multiplies by the $3B value of the data center.
+- **Out:** $/yr in property tax.
+
+**Step 5: Land** (`2_cost_model`)
+- **In:** farmland price per acre.
+- **Does:** 100 acres × price, spread over 20 years.
+- **Out:** $/yr for land (tiny).
+
+**Step 6: Add up and rank** (`2_cost_model`)
+- **Does:** electricity + cooling + tax + land = yearly cost, then sorts the counties.
+- **Out:** `outputs/county_cost_ranking.csv`. **Glasscock is #1 at $85M/yr.**
+
+**Step 7: Test the answer** (`3_robustness`)
+- **Does:** re-runs Steps 2–6 hundreds of times with different assumptions (building value, prices, cooling, ...).
+- **Out:** Glasscock stays #1 in every combination.
+
+**Step 8: Add weather damage and tax breaks** (`5_risk_and_score`)
+- **In:**
+  - FEMA's storm frequency and damage data.
+  - Each county's tax-break history.
+- **Does:**
+  - **Adds** the expected yearly storm damage.
+  - **Subtracts** the expected yearly tax-break savings.
+- **Out:** risk-adjusted $/yr. **Glasscock is still #1 at $87M/yr.**
+
+**Step 9: Add grid wait as a score** (`5_risk_and_score`)
+- **In:** years power plants wait to connect in each county (ERCOT).
+- **Does:** mixes cost and grid wait with a weight, and tries every weight from 0% to 100%.
+- **Out:** Glasscock stays #1 until grid wait counts for 33% or more.
+
+**Step 10: Charts** (`4_figures`, `6_figures_score`)
+- **Out:** 9 charts in `visualizations/`.
+
+---
+
 ## How to run
 ```bash
 cd cost_model
