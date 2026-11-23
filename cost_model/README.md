@@ -162,88 +162,148 @@ Also used, but not stored:
 
 **Total = electricity for computers + cooling (power + water) + property tax + land**
 
-| Part | Share of cost* | Range across counties |
-|---|---|---|
-| Electricity for computers | ~50% | $44–135M |
-| Property tax | ~40% | $28–80M |
-| Cooling (power + water) | ~10% | $6–22M |
-| Land | <0.1% | $0.01–0.2M |
+| Part | Share of cost* | Range across counties | Main source |
+|---|---|---|---|
+| Electricity for computers | ~50% | $44–135M | EIA utility prices (Varun) |
+| Property tax | ~40% | $28–80M | Texas Comptroller tax rates |
+| Cooling (power + water) | ~10% | $6–22M | LBNL 2024 + Lei & Masanet 2022 simulations; water prices (Arjun) |
+| Land | <0.1% | $0.01–0.2M | USDA farmland values (Olivia) |
 
 \*Share of the county-dependent costs, among ranked counties.
 
+Each part below follows the same layout: **what it is → where the numbers come from → how we use them → choices we made**.
+
 ### 5.1 Electricity for computers
-- **Formula:** `876,000 MWh × price ($/MWh)`
-- **Price data:** each utility's 2025 average industrial price from EIA = industrial revenue ÷ industrial MWh sold.
-- **County price** = the **cheapest** utility serving the county, after two clean-ups:
-  1. **Drop tiny utilities.** Utilities selling under **50,000 MWh/yr** to industry are ignored, because their averages are meaningless. 16 are dropped. Examples:
-     - Fannin Co-op sold 363 MWh and shows **$542/MWh**.
-     - Tri-County Co-op (OK) sold 1,197 MWh and shows **$43.69/MWh**.
-     - For scale, our data center alone uses 876,000 MWh.
-  2. **Same grid only.** Texas has several grids: ERCOT, SPP (Panhandle), El Paso Electric's grid (far west) and MISO (part of East Texas).
-     - ERCOT counties are priced **only from ERCOT utilities**.
-     - Without this, counties like Midland and El Paso borrowed cheap prices from other grids and looked artificially cheap.
-- **Counties left out:** 32 ERCOT counties have no priced ERCOT utility (e.g. **Midland, Galveston, Fort Bend**). Their ERCOT service is a wires-only company like Oncor or CenterPoint, which sells no electricity. **We don't make up a price; they are left out.**
-- **222 of 254 counties are ranked** (192 ERCOT + 30 on other grids).
+
+**What it is:** the power bill for the computers themselves: 100 MW running all year = 876,000 MWh.
+
+**Where the numbers come from:**
+- **U.S. Energy Information Administration (EIA), 2025.** Every US utility reports to the federal government each year how much money it made from industrial customers and how many MWh it sold them. Revenue ÷ MWh = that utility's **average industrial price** ($/MWh). The file also says which grid each utility is on.
+- **Varun's `county_electricity_summary.csv`** maps which utilities serve which county.
+- Stored here as `inputs/utility_industrial_price_2025.csv`, copied from Varun's processed data.
+
+**How we use them:** `electricity = 876,000 MWh × price`, where price = the **cheapest** utility serving the county.
+
+**Choices:**
+1. **Drop tiny utilities.** Utilities selling under **50,000 MWh/yr** to industry are ignored, because a handful of customers plus fixed fees gives a meaningless average. 16 are dropped. Examples:
+   - Fannin Co-op sold 363 MWh and shows **$542/MWh**.
+   - Tri-County Co-op (OK) sold 1,197 MWh and shows **$43.69/MWh**.
+   - For scale, our data center alone uses 876,000 MWh.
+2. **Same grid only.** Texas has several grids: ERCOT, SPP (Panhandle), El Paso Electric's grid (far west) and MISO (part of East Texas).
+   - ERCOT counties are priced **only from ERCOT utilities**.
+   - Without this, counties like Midland and El Paso borrowed cheap prices from other grids and looked artificially cheap.
+3. **No made-up prices.** 32 ERCOT counties have no priced ERCOT utility (e.g. **Midland, Galveston, Fort Bend**). Their ERCOT service is a wires-only company like Oncor or CenterPoint, which sells no electricity. They are **left out**.
+   - **222 of 254 counties are ranked** (192 ERCOT + 30 on other grids).
 
 ### 5.2 Cooling (wet vs dry)
-Cooling costs **extra electricity** and **water**. Each county is priced with two designs and gets the **cheaper** one:
 
-| Design | PUE (total ÷ computer power) | WUE (litres water per kWh) |
-|---|---|---|
-| **Wet**: outside air + evaporation, water-cooled chiller | 1.14 | 0.45 |
-| **Dry**: outside air + evaporation, air-cooled chiller | 1.17 | 0.20 |
+**What it is:** the computers turn all 100 MW into heat, and removing it costs **extra electricity** (fans, pumps, chillers) and often **water** (evaporation). Two numbers describe a cooling design:
+- **PUE** = total building power ÷ computer power. PUE 1.14 means 14% extra power on top of the computers.
+- **WUE** = litres of water used per kWh of computing.
 
-- **Base numbers:** LBNL 2024 report, Fig. 4.4, large-site medians, read off the chart (±0.02).
-  - These come from hour-by-hour physics simulations of cooling systems run on weather from 965 US weather stations.
-  - The dry WUE is 0.2, not the chart's ~0, because the report says real sites report 0.1–0.3.
-- **Climate adjustment:**
-  - Lei & Masanet (2022) give PUE/WUE by climate zone for the same kind of wet system.
-  - Each Texas zone's value ÷ the US middle value = an adjustment factor, applied to the cooling overhead (PUE − 1) and to WUE.
-  - Example: humid Houston (zone 2A) gets wet PUE 1.21; the Panhandle (zone 4B) gets 1.13.
-  - **Assumption:** dry cooling follows the same climate pattern as wet. The paper has no large-site dry design by zone.
-- **Formulas:**
-  - cooling power = `876,000 MWh × (PUE − 1) × price`
-  - cooling water = `876,000,000 kWh × WUE ÷ 3.785 L/gal ÷ 1,000 × water price ($/1,000 gal)`
-- **Water-shortage rule:** counties whose projected 2030 industrial water shortage is **above 10%** (2027 State Water Plan) must use **dry**.
+There are two main designs, and each county gets **whichever is cheaper there**:
+- **Wet:** cools with outside air plus evaporation, backed up by a **water-cooled** chiller. Less power, more water.
+- **Dry:** the same, but backed up by an **air-cooled** chiller, like a giant AC unit. A bit more power, much less water.
+
+**Where the numbers come from: the literature simulated this for us.**
+- **Lei & Masanet (2022)**, *"Climate- and technology-specific PUE and WUE estimations for U.S. data centers using a hybrid statistical and thermodynamics-based approach"*, Resources, Conservation & Recycling 182.
+  - The researchers built a **physics model of a data center's cooling equipment**: fans, pumps, chillers, cooling towers and evaporative pads.
+  - They **simulated big data centers hour by hour over a full year, using real hourly weather** (temperature and humidity) for each US climate zone.
+  - Each hour, the model decides how the plant cools: free outside air when it's cool, evaporation when it's warm and dry, chillers when it's hot. It then adds up the power and water used.
+  - Each setup was run 50 times with different equipment efficiencies, giving a range for every zone.
+  - They checked the results against real PUE/WUE reported by Facebook data centers.
+  - **Output: annual PUE and WUE for each cooling design in each climate zone.** The data are public ([github.com/nuoaleon/Data-Center-Water-footprint](https://github.com/nuoaleon/Data-Center-Water-footprint)), stored here as `inputs/lei_masanet_2022_UE.xlsx`.
+- **LBNL 2024 *United States Data Center Energy Usage Report*** (Shehabi et al., Lawrence Berkeley National Lab, for the Department of Energy and Congress).
+  - It ran **the same simulation** (Lei is a co-author) on weather from **965 US weather stations**, and added **large-site dry designs**, which the 2022 paper lacked.
+  - Fig. 4.4 gives US-wide PUE/WUE ranges for every design and site size. https://escholarship.org/uc/item/32d6m0d1
+- **DOE Scout** gives each Texas county's ASHRAE climate zone (`inputs/climate_zone_by_county.csv`). Texas has 5 zones, from 2A humid (Houston) to 4B (Panhandle).
+
+**How we use them:**
+1. **Level: LBNL** large-site medians, read off Fig. 4.4 (±0.02):
+
+   | Design | PUE | WUE (L/kWh) |
+   |---|---|---|
+   | Wet (water-cooled chiller) | 1.14 | 0.45 |
+   | Dry (air-cooled chiller) | 1.17 | 0.20 |
+
+   The dry WUE is 0.2, not the chart's ~0, because the report itself says real sites report 0.1–0.3.
+2. **Climate: Lei & Masanet** zone results.
+   - Each Texas zone's value ÷ the US middle value = an adjustment factor, applied to the cooling overhead (PUE − 1) and to WUE.
+   - Example: humid Houston (2A) gets wet PUE 1.21 and the Panhandle (4B) gets 1.13. Humid air makes cooling harder.
+   - Check: the paper's US middle WUE (0.46) matches LBNL's wet value (0.45), so the two sources line up.
+3. **Cost of each design:**
+   - power = `876,000 MWh × (PUE − 1) × electricity price`
+   - water = `876,000,000 kWh × WUE ÷ 3.785 L/gal ÷ 1,000 × water price ($/1,000 gal)`
+   - Water price comes from Arjun's `water_by_county.csv` (Texas Municipal League commercial water bills).
+4. **Keep the cheaper design.**
+
+**Choices:**
+- **Dry follows wet's climate pattern** (assumption). The 2022 paper has no large-site dry design by zone. Both mostly cool with outside air, so the pattern should be similar.
+- **Water-shortage rule:** counties whose projected 2030 industrial water shortage is **above 10%** must use **dry**. The shortage comes from the 2027 State Water Plan via Arjun's `water_by_county.csv`.
 - **Result:** among the 222 ranked counties, wet in 185 and dry in 37. Wet usually wins because water is cheap.
 
 ### 5.3 Property tax
-- **Formula:** `$3B × (county rate + school district rate + special district rate) ÷ 100`. Rates are $ per $100 of value.
-- **Why $3B:**
-  - Building + power + cooling ≈ $15M/MW → **$1.5B** ([Cushman & Wakefield 2026](https://irei.com/news/cushman-wakefield-releases-2026-data-center-development-cost-guide-citing-21-rise-in-per-mw-construction-costs/): $8.9–23.3M/MW, excluding chips).
-  - AI computers ≈ $30M/MW new. Texas taxes them as business equipment, and their taxable value falls as they age, so about half on average → **$1.5B**.
-- **Which rates:**
-  - **County:** the county's total rate.
-  - **School district:** the **median** of the districts in the county. A real site sits in one district.
-  - **Special districts:** only area-wide types (hospital, college, emergency services, groundwater), using the median per type, then summed.
-  - Neighborhood districts (MUDs etc.) are left out. Rates above the legal cap are treated as data errors (12 rows).
-  - **City tax is left out:** big data centers are usually built outside city limits.
+
+**What it is:** Texas has no state property tax. Every county, school district and special district sets its own rate every year, and they stack. A data center pays all of them, every year, on its building **and** its computers.
+
+**Where the numbers come from:**
+- **Texas Comptroller, 2025 Tax Rates and Levies.** Every taxing unit's adopted rate, in 3 files: counties, school districts, special districts (`inputs/2025-*-rates-levies.xlsx`). Rates are $ per $100 of value.
+- **Taxable value ($3B):**
+  - Building + power + cooling ≈ $15M per MW → **$1.5B** ([Cushman & Wakefield 2026](https://irei.com/news/cushman-wakefield-releases-2026-data-center-development-cost-guide-citing-21-rise-in-per-mw-construction-costs/): $8.9–23.3M/MW in North America, excluding chips).
+  - AI computers (GPUs, networking) ≈ $30M per MW new (Crusoe 2025; Epoch AI). Texas taxes them as business equipment, and appraisal offices lower their value as they age, so about half on average → **$1.5B**.
+
+**How we use them:** `property tax = $3B × (county rate + school district rate + special district rate) ÷ 100`
+
+**Choices:**
+- **School district:** a county can contain many, so we use the **median** of the districts in the county. A real site sits in one.
+- **Special districts:** only area-wide types (hospital, college, emergency services, groundwater), using the median per type, then summed.
+  - Neighborhood districts (MUDs etc.) are left out, because they cover single subdivisions.
+  - Rates above the legal cap are treated as data errors (12 rows dropped).
+- **City tax is left out:** big data centers are usually built outside city limits.
 - **Missing data:** two counties have no usable county rate (Culberson, Reagan) and get the median county rate.
-- **Sticker price:** no negotiated tax breaks in Section 1. Section 2 and the robustness check handle those.
+- **Sticker price:** no negotiated tax breaks here. Section 2 and the robustness check handle those.
 
 ### 5.4 Land
-- **Formula:** `100 acres × farmland $/acre × 0.102`
-- **0.102** = the yearly payment on a 20-year loan at 8%.
-- Farmland is cheaper than industrial land, but land is under 0.1% of cost, so it doesn't matter.
+
+**What it is:** buying 100 acres, turned into a yearly cost.
+
+**Where the numbers come from:** Olivia's `county_landcost_panel_tx_2002_2025.csv`: USDA farmland (land + buildings) value per acre, 2025.
+
+**How we use them:** `land = 100 acres × $/acre × 0.102`. The 0.102 is the yearly payment on a 20-year loan at 8%.
+
+**Choices:** farmland is cheaper than industrial land, but land is under 0.1% of cost, so it doesn't change the ranking.
 
 ---
 
 ## 6. Section 2: risk-adjusted cost and grid-wait score
 
-**Risk-adjusted cost = Section 1 cost + expected weather damage − expected tax-break savings**
+**Risk-adjusted cost = Section 1 cost + expected weather damage − expected tax-break savings**, then a score that adds grid wait.
 
 ### 6.1 Expected weather damage ($/yr)
-- **Formula:** `$3B × Σ over hazards (events per year × share of building value lost per event)`
-- **Data:** FEMA National Risk Index. For each county and hazard it gives the **annualized frequency** and the **historic loss ratio for buildings**. FEMA's own expected annual loss is exposure × frequency × loss ratio.
-- **Hazards:** tornado, ice storm, hail, strong wind, hurricane, winter weather, lightning, wildfire, heat wave, cold wave.
-- **Floods are left out by default:** FEMA's flood losses apply to buildings in the floodplain, and a data center would be sited outside it. The robustness check tests including them.
-- **Typical county:** about $2M/yr. Coastal counties are much higher.
-- **Physical damage only:** grid outages are mostly covered by on-site backup generators.
+
+**What it is:** the average yearly cost of storms and other hazards damaging the facility.
+
+**Where the numbers come from:** the **FEMA National Risk Index** (Dec 2025; `inputs/fema_nri_texas_counties.csv`). For every county and 18 hazards, FEMA:
+- counts how often the hazard has hit the county in the historical record → **events per year** (the same numbers as Idil's `texas_county_weather_2025.csv`; we checked they're identical), and
+- looks at historical damage records → **the share of a building's value destroyed per event** (the "historic loss ratio").
+
+FEMA's own expected annual loss is exactly value × events per year × loss ratio.
+
+**How we use them:** `weather damage = $3B × Σ over hazards (events per year × share lost per event)`
+
+**Choices:**
+- **Hazards included:** tornado, ice storm, hail, strong wind, hurricane, winter weather, lightning, wildfire, heat wave, cold wave.
+- **Floods are left out by default.** FEMA's flood losses apply to buildings in the floodplain, and a data center would be sited outside it. The robustness check includes them.
+- **Physical damage only.** Grid outages are mostly covered by on-site backup generators.
+- **Result:** about $2M/yr in a typical county. Coastal counties are much higher.
 
 ### 6.2 Expected tax-break savings ($/yr)
-- **What's possible:** under Ch. 312, a county can cut **its own** property tax (not school tax) for up to 10 years.
-- **Formula:** `chance of a break × 75% abated × county tax × 10/20 years`
-- **The chance comes from the county's track record** (your `tax_abatement_by_county.csv`):
+
+**What it is:** under Tax Code Ch. 312, a county can cut **its own** property tax (not school tax) for up to 10 years to attract a project. Section 1 assumed no break, so this subtracts the expected savings.
+
+**Where the numbers come from:** Arjun's `tax_abatement_by_county.csv`, built from the **Texas Comptroller's Ch. 312 registry**, which lists every abatement agreement in the state. It tells us each county's **track record**. It does **not** record the % or $ of each deal.
+
+**How we use them:** `expected savings = chance of a break × 75% abated × county tax × 10/20 years`. The chance depends on track record:
 
 | Track record | Counties | Chance (assumption) |
 |---|---|---|
@@ -252,16 +312,26 @@ Cooling costs **extra electricity** and **water**. Each county is priced with tw
 | Only expired / pending abatements | 30 | 0.4 |
 | Never used Ch. 312 | 127 | 0.1 |
 
+**Choices:**
 - The chances and the 75% are **assumptions**, because the registry has no % or $. They're tested in §7.
-- **Typical saving:** about $1M/yr. It's small, because county tax is only part of the property tax.
+- **Result:** about $1M/yr typically. It's small, because county tax is only part of the property tax.
 
 ### 6.3 Grid wait (score)
-- **Measure:** `gen_queue_median_yrs_waiting` = the median years the county's queued power plants have waited to connect. A long wait suggests a slow, busy grid.
-- **Missing data:** counties with no queued projects get the statewide median (flagged `grid_wait_missing`).
-- **Score** = `(1 − w) × cost + w × grid wait`, with both scaled from 0 (best ERCOT county) to 1 (worst).
-- **The weight `w` is a preference, so it's swept from 0 to 1:**
+
+**What it is:** how slow the local grid is at connecting new big projects.
+
+**Where the numbers come from:** Arjun's `ercot_gen_queue_by_county.csv`, built from **ERCOT's Generator Interconnection Status report** (Oct 2026). It lists every power plant waiting to connect, when it entered the queue, and its county. `gen_queue_median_yrs_waiting` = the median years the county's queued plants have waited.
+
+**How we use them:**
+- **Score** = `(1 − w) × risk-adjusted cost + w × grid wait`, with both scaled from 0 (best ERCOT county) to 1 (worst). Lower is better.
+- The weight `w` is a preference, so it's swept from 0 to 1:
   - **Glasscock stays #1 until grid wait gets about 33% of the weight.**
   - Above that, **Burleson**, then **Irion**, then **Llano** lead. They have short grid waits.
+
+**Choices:**
+- **Kept as a score, not $.** There's no honest way to price a year of waiting.
+- **Missing data:** counties with no queued projects get the statewide median (flagged `grid_wait_missing`).
+- **Caveat:** this is the queue for *power plants*. No public queue for data centers exists.
 
 ### 6.4 Result
 | Rank | County | Section 1 | + weather | − tax break | Risk-adjusted |
