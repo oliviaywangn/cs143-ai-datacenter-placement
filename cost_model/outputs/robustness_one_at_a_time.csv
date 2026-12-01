@@ -1,0 +1,16 @@
+guess,setting,winner,Glasscock_rank,Glasscock_cost_change_$M,top10_kept
+Electricity price,0.85x,Glasscock,1,-8.49579696986808,9
+Electricity price,1.15x,Glasscock,1,8.495796969868108,9
+Taxable value,"1,500,000,000.0$",Glasscock,1,-13.857,8
+Taxable value,"4,500,000,000.0$",Glasscock,1,13.857000000000015,9
+Tax breaks (x0.5),0.5x,Glasscock,1,-13.857,8
+Cooling overhead,0.7x,Glasscock,1,-2.216537899209678,9
+Cooling overhead,1.3x,Glasscock,1,2.216537899209708,10
+Cooling water,0.5x,Glasscock,1,-0.4245121431902349,10
+Cooling water,1.5x,Glasscock,1,0.4245121431902498,9
+Shortage cutoff,5%,Glasscock,1,0.0,10
+Shortage cutoff,20%,Glasscock,1,0.0,10
+Min. utility size,"10,000MWh",Glasscock,1,0.0,10
+Min. utility size,"100,000MWh",Glasscock,1,0.0,10
+Special districts,False,Glasscock,1,-0.114,7
+Land (400 acres),400ac,Glasscock,1,0.05280018505392969,10
